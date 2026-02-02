@@ -1,0 +1,3325 @@
+Detailing Manual V3 – 20/05/2025
+
+Steelcraft Framing Detailing Manual
+
+1|Page
+
+Detailing Manual V3 – 20/05/2025
+
+Contents
+Step 1 ............................................................................................................................................................ 5
+Step 2 ............................................................................................................................................................ 7
+Step 3 ............................................................................................................................................................ 8
+Creating a new job .................................................................................................................................... 8
+Step 4 .......................................................................................................................................................... 10
+Import DWG into Vertex ......................................................................................................................... 11
+Step 5 .......................................................................................................................................................... 10
+Set Project Parameters ........................................................................................................................... 10
+Step 6 .......................................................................................................................................................... 13
+Generating the walls for the Ground Floor............................................................................................. 13
+Step 7 .......................................................................................................................................................... 24
+Creating bulkheads, bath frames and webbed beams ........................................................................... 24
+Step 8 .......................................................................................................................................................... 31
+Creating the concrete slab ...................................................................................................................... 31
+Step 9 .......................................................................................................................................................... 33
+Inserting window openings to the walls ................................................................................................. 33
+Step 10 ........................................................................................................................................................ 38
+Inserting doors to the walls .................................................................................................................... 38
+Step 11 ........................................................................................................................................................ 40
+Inserting the ceiling................................................................................................................................. 40
+Step 12 ........................................................................................................................................................ 43
+Inserting the roof .................................................................................................................................... 43
+Step 17 ........................................................................................................................................................ 56
+Inserting the trusses in the architectural model..................................................................................... 56
+Step 14 ........................................................................................................................................................ 76
+Inserting the structural steel in the architectural model ........................................................................ 76
+Step 15 ........................................................................................................................................................ 96
+Checking Elevations to compare, heel heights, parapets, ...................................................................... 96
+Step 16 ...................................................................................................................................................... 103
+Generating parts for Roof Panels.......................................................................................................... 103
+Step 17 ...................................................................................................................................................... 115
+Adjusting the wall heights..................................................................................................................... 115
+2|Page
+
+Detailing Manual V3 – 20/05/2025
+
+Step 18 ...................................................................................................................................................... 121
+Generating parts for roof trusses ......................................................................................................... 121
+Step 19 ...................................................................................................................................................... 126
+Adjust webs and connections on the Roof Trusses .............................................................................. 126
+Step 20 ...................................................................................................................................................... 153
+Generating wall panels on the First Floor ............................................................................................. 153
+Step 21 ...................................................................................................................................................... 162
+Generating the parts of the frames ...................................................................................................... 162
+Step 22 ...................................................................................................................................................... 163
+Adjusting the parts of the frames ......................................................................................................... 163
+Step 23 ...................................................................................................................................................... 188
+Creating the ceiling panels .................................................................................................................... 188
+Step 24 ...................................................................................................................................................... 189
+Generating the parts of the bath frames .............................................................................................. 189
+Step 25 ...................................................................................................................................................... 192
+Generating the K braces........................................................................................................................ 192
+Step 26 ...................................................................................................................................................... 198
+Add noggins, niches, and shelving studs............................................................................................... 198
+Step 27 ...................................................................................................................................................... 204
+Checking the collision between structural steel, roof trusses, roof panels, ceiling panel, and wall
+frames ................................................................................................................................................... 204
+Step 28 ...................................................................................................................................................... 207
+Generating the panel drawings............................................................................................................. 207
+Step 29 ...................................................................................................................................................... 211
+Renaming the Roof Panels and Trusses ................................................................................................ 211
+Step 30 ...................................................................................................................................................... 213
+Generating the SF Plans for the engineer ............................................................................................. 213
+Step 31 ...................................................................................................................................................... 231
+Fixing all the mark-ups and resend for the engineer approval ............................................................. 231
+Step 32 ...................................................................................................................................................... 232
+Generating the CSV Files ....................................................................................................................... 232
+Step 33 ...................................................................................................................................................... 236
+Finalizing the job ................................................................................................................................... 236
+Appendix A ................................................................................................................................................ 241
+3|Page
+
+Detailing Manual V3 – 20/05/2025
+
+Layers Index .......................................................................................................................................... 241
+Appendix B ................................................................................................................................................ 242
+SF Standard Drawings ........................................................................................................................... 242
+Appendix C ................................................................................................................................................ 243
+SF Standard Panel Labels ...................................................................................................................... 243
+Appendix D ................................................................................................................................................ 243
+SF Standard File Naming ....................................................................................................................... 243
+Appendix E ................................................................................................................................................ 244
+Changing Vertex Settings ...................................................................................................................... 244
+
+4|Page
+
+Detailing Manual V3 – 20/05/2025
+
+This manual must be used to do all the Steelcraft detailing jobs. All detailers must follow the steps
+to make sure that every job is detailed correctly and following the Steelcraft Standards and KPI’s.
+By using this manual, every low-set house must be detailed within maximum 3 working days and
+every-high set house must be detailed within 5 working days.
+
+Detailing Process
+1) Start and complete detailing.
+2) Send the job for engineering markups.
+3) Complete the markups from engineer.
+4) Send job to supervisor for checking.
+5) Complete markups from supervisor.
+6) Send job back to engineer for Form 15.
+7) Prepare files for printing.
+8) Let the office administrator know the job is ready for printing.
+9) Complete check flow.
+10) Update job information in Nexvia
+
+Step 1
+Receive all the information sent from the builder to the Sales Department, analyze the plans and write
+an e-mail asking for all the details that are not clear on the plans and were not explained by the
+documents sent to the Sales Department.
+Information that detailers must receive from the builder before start detailing:
+1)
+2)
+3)
+4)
+5)
+
+External door manufacturer and model.
+Preferred internal opening sizes (including cavity sliders, robe doors, niches).
+Specific heel heights (mainly for lower roof on a highest).
+Floor joist height.
+Thermal break specifications.
+
+5|Page
+
+Detailing Manual V3 – 20/05/2025
+
+FIRST THINGS TO DO WHEN STARTING A JOB
+•
+
+Open and create a Detailing Checklist for your job and complete as you go.
+
+•
+
+Open Nexvia and find the job you are going to detail. Press “START” and pause
+whenever you take a break from the job you are detailing.
+
+•
+
+Open your job detailing schedule and add your new job to the list.
+
+•
+
+Open your job folder and print the final plans.
+
+•
+
+Open engineering markups (If it`s not in the folder, send an email to the engineer).
+
+•
+
+Keep the builder specification sheet open on your screen.
+
+•
+
+Find and print window schedule. If not in the folder, ask Wayne.
+
+•
+
+Open the WIP Dashboard and double check if your job is a copy or not.
+
+•
+
+Open cubit to check what the quote has allowed.
+
+•
+
+Find and highlight the following items in your plans:
+-
+
+Wind Rating
+Ac Unit type and location
+AC Air return
+Manhole
+Bulkheads
+Cladding specifications
+Bath frame (If free standing bath, no need frame)
+Bathroom vanities (Wall hung or free standing)
+Roof pitch
+Wall height
+Joinery height
+Stepdown on wet areas
+Fixtures noggings
+Roof overhang
+Roof extra load
+Niches
+90mm walls
+Identify if the job is using Ceiling battens or ICJ`s
+Rebate.
+Steel posts or timber posts.
+Plumb Cut
+
+6|Page
+
+Detailing Manual V3 – 20/05/2025
+
+Step 2
+Send the job to the Steelcraft Certifying Engineer asking for preliminary mark-ups. The Certifying
+Engineer will need the following information:
+1.
+2.
+3.
+4.
+5.
+
+SF Number
+Job Address
+Architectural Plans
+Wind Rating
+Cubit
+
+The certifying engineer will then give you the job’s preliminary mark-ups containing the following
+information:
+1)
+2)
+3)
+4)
+5)
+
+Nominated internal load bearing walls.
+Location and size of structural steel.
+Forces acting on the house.
+Direction and Spacing of the Trusses.
+Extra Reinforcements for Lintels, Webbed Beams, and Opening Headers.
+
+7|Page
+
+Detailing Manual V3 – 20/05/2025
+
+Step 3
+Creating a new job
+When creating a new job, follow these steps:
+1) Insert the Job Number in Project id box.
+2) Insert the Job Address in the Name box.
+3) Choose the appropriate template.
+
+8|Page
+
+Detailing Manual V3 – 20/05/2025
+
+4) Insert information that will appear in the SF Plans
+NOTE:
+Builder’s info such as address, ABN, QBCC license, phone and e-mail are not important.
+
+9|Page
+
+Detailing Manual V3 – 20/05/2025
+
+Step 4
+Set Project Parameters
+1) Go to Settings >> Design Settings >> Project Parameters
+
+2) Insert the correct height for the ground floor, and the window joinery height.
+
+10 | P a g e
+
+Detailing Manual V3 – 20/05/2025
+
+Step 5
+Import DWG into Vertex
+1)
+2)
+3)
+4)
+5)
+
+Go to the File tab >> Open file.
+Select the DWG file or drag the file from the folder to Vertex.
+Go to the File tab >> Save as
+Open a new folder in the Job folder (Z/Vertex/shared/projects/job number) called “ref”.
+Save the file as a .vxp file.
+
+11 | P a g e
+
+Detailing Manual V3 – 20/05/2025
+
+6) Go to Reference Drawing tab and open Reference Drawing or Model
+7) Select the file the .vxp file.
+8) Move the bottom left corner of the house to the reference point.
+a. Reference Drawings tab >> move >> select the reference drawing >> pick the bottom left
+corner and move to the reference point >> Press shift/A
+9) Select the layers that are relevant for detailing.
+a. Reference Drawings >> Select Layer >> Select the reference drawing >> select the layers.
+
+10) To turn reference drawings on and off, go to Reference Drawings >> Properties >> Turn the
+reference drawings on and off.
+
+12 | P a g e
+
+Detailing Manual V3 – 20/05/2025
+
+11) Draw brick work Lines around the house with the grey color from RGB Palette 128-128-128.
+
+Step 6
+Generating the walls for the Ground Floor
+Before choosing the wall, check with the builder if there are any special cladding requirements, e.g.:
+double studs at 1200mm crs, studs at 450mm crs, 2 rows of noggins, 3 rows of noggins, etc.
+1) Pick the external and internal load-bearing walls according to the width of the wall, the height,
+wind category, Roof Load Width, if using ceiling battens or ICJ’s and space between studs
+a. The height of the walls is as the formulas below (minimum wall height is 2440mm):
+
+b. The internal load-bearing walls must be defined by the engineer. If for any reason the
+detailer needs to decide which walls will be loadbearing, avoid spans bigger than 6.2m.
+
+NOTE:
+Both external and internal load-bearing walls must be at least 0.75bmt
+
+2) Draw the external walls first, in clockwise direction, picking the external bottom left corner of the
+building.
+a. The arrow must be pointing to the external side of the house – This means that the label
+of the walls will be outside of the house.
+b. Lock the direction of the wall vertically by pressing ‘I’ or horizontally by pressing ‘U’.
+
+13 | P a g e
+
+Detailing Manual V3 – 20/05/2025
+
+3) Pick the internal non-load-bearing walls from the library.
+a. The arrow shows the non-load-bearing wall with a middle noggin.
+b. The height on the non-load-bearing walls is Ceiling Level minus 15mm for ICJs and
+30mm for Ceiling Battens.
+
+NOTE:
+Internal non-load-bearing walls must be at least 0.55bmt
+
+4) Draw the internal non-load-bearing walls in a way that makes it easier to insert the openings.
+a. The arrow must be pointing to the side that has more space – This means that the label
+of the walls will be on the side that has more space, making the SF Plans clearer to read.
+14 | P a g e
+
+Detailing Manual V3 – 20/05/2025
+
+b. Lock the direction of the wall vertically by pressing ‘I’ or horizontally by pressing ‘U’.
+
+NOTE:
+Attention when doing 90mm walls. The Steelcraft 90mm profile is 89mm so there will be a 1mm gap
+between the DWG walls and Vertex walls. When doing external walls, the gap must be inside the house,
+making the overall dimension as per plans and increasing the size of the rooms by 1mm. When the 90mm
+is an internal wall, place the 89mm profile in the middle of the 90mm wall.
+c. To change the side of the arrow: Right click >> Press the mirror tool and select the side of
+the wall.
+
+15 | P a g e
+
+Detailing Manual V3 – 20/05/2025
+
+5) After generating all the walls, check the arrow sides by selecting one wall >> Ctrl A >> Flip.
+
+6)
+
+7) Check the connection between walls by selecting one wall >> if this wall is connected its edges
+will be red, if it is not connected, it will be blue.
+
+a. To connect the wall: right click on the edge circle >> Create T connection or Create
+Corner or Butt >> select the wall that it will connect to. Then the edge circle will turn
+red.
+
+16 | P a g e
+
+Detailing Manual V3 – 20/05/2025
+
+8) Change the internal walls that the engineer defined as loadbearing.
+a. Select the walls >> right click >> Properties >> select the internal load-bearing wall
+according to the width of the wall, roof load width, wind category and if using ICJ or ceiling
+battens.
+
+NOTE:
+Always check the height and the thickness of the wall
+
+17 | P a g e
+
+Detailing Manual V3 – 20/05/2025
+
+9) After all connections are checked, check all dimensions, and highlight with green color in the
+printed architectural plans the dimensions that are correct and highlight with orange the
+dimensions that are wrong and should be double-checked with the builder.
+a. To create the dimensions on Vertex, first create lines around the house.
+i. Open Drafting tab >> Select Rectangle >> draw a rectangle around the house.
+ii. Select the rectangle and select the middle of one of its sides >> drag one side to
+the external wall and press ‘Q’ to make the external wall as your reference point
+>> lock the direction of the line by pressing ‘U’ or ‘I’ and type 1500.
+iii. Make all sides of the rectangle 1500mm from the external wall.
+
+b.
+
+select the rectangle >> right click >> offset >> distance 800mm and Count 5 >> Pick the
+outside of the rectangle >> OK > Select all rectangles >> change color to gray.
+
+18 | P a g e
+
+Detailing Manual V3 – 20/05/2025
+
+c. Add the dimensions on the lines in a similar way to what was done in the architectural
+plans. After selecting the dimensioning of Walls, Profiles and Trusses, click on one side of
+the building, lock direction, and click on the other side of the building, then place the
+dimensions on one of the lines of the rectangle that you created This will make It easier
+to check all dimensions.
+
+19 | P a g e
+
+Detailing Manual V3 – 20/05/2025
+
+20 | P a g e
+
+Detailing Manual V3 – 20/05/2025
+
+10) Change layers of the rectangles and dimensions.
+a. Select all the rectangles >> go to properties >> Change layers from 1 Drafting Lines to
+239 Custom Layer (See Appendix A).
+
+21 | P a g e
+
+Detailing Manual V3 – 20/05/2025
+
+b. Hide 239 Custom Layer.
+
+c. Select the dimensions by dragging the mouse on them.
+22 | P a g e
+
+Detailing Manual V3 – 20/05/2025
+
+d. Change the layer from 4 Dimensions to 238 Custom Layer (See Appendix A).
+
+23 | P a g e
+
+Detailing Manual V3 – 20/05/2025
+
+Step 7
+Creating bulkheads, bath frames and webbed beams
+1) To create bulkheads, create non-loadbearing walls and change the bottom height to the required
+bulkhead height. The top height of the bulkhead must be the same height as the load-bearing
+walls because the carpenters will connect the top of the bulkhead to the bottom chord of the
+trusses. Make the panel 2mm shorter on each side for a smooth fit between walls.
+
+2) Create a ceiling panel between the bulkhead and the wall.
+a. Press ‘F4’ and go to Ground Floor Ceiling.
+
+24 | P a g e
+
+Detailing Manual V3 – 20/05/2025
+
+b. Select Ceiling in the Drafting tab and select the SF-70x35x0.75mm ceiling.
+
+3) Shape the ceiling on the ground floor ceiling layout by selecting one corner of the bulkhead and
+the opposite corner of the bulkhead. Make the ceiling flat panel 5mm shorter in length and width
+and place it in the center.
+
+25 | P a g e
+
+Detailing Manual V3 – 20/05/2025
+
+4) Go to the 3D model by pressing ‘F2’ and adjust the height of the ceiling panel, by moving the
+bottom of the ceiling to the bottom of the bulkhead.
+NOTE:
+In 3D, you can lock the direction to the X-axis by pressing ‘U’, Y-axis by pressing ‘I’, or Z-axis by
+pressing ‘O’.
+
+5) To create a bath frame
+a. Create an internal non-load-bearing wall with the height and the distance from the wall
+determined by the builder for the bath frame and create a ceiling panel on top of bath
+frame to the wall.
+
+26 | P a g e
+
+Detailing Manual V3 – 20/05/2025
+
+NOTE:
+The height of the non-load-bearing wall will be the height of bath frame minus 70mm.
+b. Adjust the height of the ceiling panel, so the ceiling panel sits on the top of the bath frame.
+6) Create an opening on the ceiling by using the hole tool.
+a. The opening must be 50mm minus the length and the width of the bathtub that will be
+installed.
+b. Make sure that the opening is centered to the finish wall including the sheet and tile
+(approximately 18mm). So, place the hole in the middle of the ceiling panel and move it
+18mm from the wall where tiles will be installed. Check if the difference between one side
+and the other side is 36mm.
+
+27 | P a g e
+
+Detailing Manual V3 – 20/05/2025
+
+OBS: On the example below one side is 117mm and the other side is 153mm (36mm
+difference). Please see that distance from the tiles is the same on both sides.
+
+7) Inserting webbed beams
+a. Select Wall >> SF 70x35mm Walls >> Webbed Beam 70 >> SCF Beam 70x35mm, 0.95 LB
+>> Keep the height 300mm for now but remember to change it after generating the roof
+and the trusses >> pick the internal corner (the webbed beam will be sitting on top of the
+wall).
+
+28 | P a g e
+
+Detailing Manual V3 – 20/05/2025
+
+NOTE:
+Webbed Beams must be at least 0.95bmt
+
+b. Shape the webbed beam >> go to the 3D >> move the top of the beam to the top of the
+wall.
+29 | P a g e
+
+Detailing Manual V3 – 20/05/2025
+
+c. If a webbed beam will not be connected to the corner of the external wall, position the
+webbed beam from the slab with the same distance as the distance of our external wall
+to the brick veneer.
+
+30 | P a g e
+
+Detailing Manual V3 – 20/05/2025
+
+Step 8
+Creating the concrete slab
+1) Go to ground floor deck >> Select “Floor” >> SF structures >> Concrete Foundations.
+
+31 | P a g e
+
+Detailing Manual V3 – 20/05/2025
+
+2) Draw the concrete slab around the cladding or brickwork line.
+
+3) Make the set downs according to the slab plan – Attention to the rebate on doors.
+a. To create the set down, clip the concrete slab around the frames.
+i. Select the concrete slab >> click on Clip >> draw the lines around the frames.
+ii. Select the external part of the concrete slab >> right click >> properties >> change
+the thickness allowing the step down >> Ok >> select the part to be dropped >>
+drop it by the height of the set down detail on the slab plan.
+iii. Also clip the rebate on doors and drop it by the rebate height – normally this
+information is not on the slab plan, the detailer must confirm with the builder the
+size of the rebate.
+
+32 | P a g e
+
+Detailing Manual V3 – 20/05/2025
+
+Step 9
+Inserting window openings to the walls
+1) To create the windows openings, select Insert Window >> Exterior Opening >> Custom.
+
+2) The size of the opening must be defined by the builder and/or the window manufacturer.
+Different manufacturers require different clearances for their windows. Get the window and studopening dimensions from the Window Schedule. The Window Schedule should state the location,
+window number, height and width for the window and the clearance for the wall frame.
+
+33 | P a g e
+
+Detailing Manual V3 – 20/05/2025
+
+3) The elevations on the architectural plans should show the joinery height of the windows (normal
+joinery heights are 2100 and 2400mm). The detailer should then add 30mm to the header height.
+
+34 | P a g e
+
+Detailing Manual V3 – 20/05/2025
+
+4) Window on a kitchen bench
+a. Some builders have a standard detail for windows that sit on top of a bench, normally on
+kitchens and pantries. This means that the windowsill and window header will be lower
+than the other windows.
+
+35 | P a g e
+
+Detailing Manual V3 – 20/05/2025
+
+b. The architectural plans should show what is the height of the bench (normally it is
+900mm). The detailer should then allow 30mm clearance in the bottom, making the sill
+height 870mm. Also, allow 30mm clearance on top. So, if the window is 600mm high, the
+opening will be 660mm high.
+
+5) Press ok >> place the windows according to the builder’s decision. The window can be placed in
+3 different ways:
+a. As per DWG – If the builder asks the detailer to place the windows as per DWG positions,
+the detailer should have the center of the window matching the center of the window in
+the DWG. To centralize the window, select the middle of the window and use the ‘D’
+shortcut. Then select each side of the window.
+b. Centered in the room – The detailer must position the center of the window in the center
+of the room.
+c. As per the dimensions on the PDF plans – The detailer must position the window
+according to the distances on the PDF and consider the clearances. See the example
+below:
+
+The distance from the corner of the of the wall frame to the start of the opening will be the distance from
+the cladding or brickwork to the window minus the thickness of the cladding and thermal break and the
+clearance that is allowed for the opening.
+In this example, the Hebel plus the batten is 110mm, so the distance between the corner of the frame
+and the start of the opening will be:
+Location of the window from the corner of the wall: 895-110-30= 775
+d. To place the window: Select the opening >> Select the wall where the window must be
+placed >> pick the corner of the cladding or brickwork >> type the distance minus the
+clearance.
+36 | P a g e
+
+Detailing Manual V3 – 20/05/2025
+
+6) Inserting doors on a concrete rebate
+a. Doors on concrete rebate must have the joinery height dropped the size of the rebate.
+Example: if the rebate is 30mm and the header height is 2430, the head height on the
+frame will be: 2430 – 30=2400mm
+
+37 | P a g e
+
+Detailing Manual V3 – 20/05/2025
+
+Step 10
+Inserting doors to the walls
+1) Inserting external doors to the frame:
+a. Use Insert Door >> 01.sfp basic Openings and choose the type of door you need. The
+opening will be displayed in millimeters.
+b. Entry doors usually require bigger openings than the doors of the rest of the house. If the
+required opening size is not provided, ask the builder for their preferred opening size, or
+ask the door manufacturer for their required opening size.
+c. After the detailer knows the details of the entry door, go to the Insert Window >> select
+custom >> edit the dimensions as per the details given by the builder or manufacturer >>
+place the opening in the position as per plan.
+
+2) Inserting internal doors to the frame:
+a. Internal doors normally have the following standard sizes:
+i.
+620x2040mm
+v.
+ii.
+720x2040mm
+vi.
+iii.
+820x2040mm
+vii.
+iv.
+920x2040mm or
+viii.
+
+620x2340mm
+720x2340mm
+820x2340mm
+920x2340mm
+
+38 | P a g e
+
+Detailing Manual V3 – 20/05/2025
+
+b. The openings for internal doors are height plus 60mm and width plus 53mm. So, the
+standard openings are:
+i. 673x2100mm
+v. 673x2400mm
+ii. 773x2100mm
+vi. 773x2400mm
+iii. 873x2100mm
+vii. 873x2400mm
+iv. 973x2100mm or
+viii. 973x2400mm
+
+c. If you need to change the reference, click with the right mouse button, and choose the
+best option.
+
+d. When the internal door is located next to the corner of another wall, you should place the
+door at least 35mm distance from the corner wall.
+e. Place the mouse on top of the reference line – wall in the corner (do not click) –> ‘Q’ –>
+move the mouse in the direction you want the door to move –> write the distance you
+want the door to move (Ex: 35) –> Confirm.
+
+f.
+
+To centralize a door: Change the door reference to the middle –> ‘D’ –> select the
+extremities between where you need to centralize –> Confirm.
+
+3) Insert cavity-sliders to the frames.
+a. Cavity-sliders are placed on 90mm walls.
+b. Cavity slider doors are normally standard:
+i. 620x2100
+ii. 720x2100
+iii. 820x2100
+iv. 920x2100 or
+
+v.
+vi.
+vii.
+viii.
+
+620x2400
+720x2400
+820x2400
+920x2400
+
+39 | P a g e
+
+Detailing Manual V3 – 20/05/2025
+
+c. The openings for cavity sliders must be width x 2 + 60mm and the height 2130 or
+2430mm.
+i. 1300x2130
+v. 1300x2430
+ii. 1500x2130
+vi. 1500x2430
+iii. 1700x2130
+vii. 1700x2430
+iv. 1900x2130 or
+viii. 1900x2430
+NOTE:
+For Single Cavity Sliders:
+
+For Double Cavity Sliders:
+
+Width = Leaf Size x 2 + 60mm
+
+Width = Leaf Size x 4 + 80mm
+
+4) Insert garage door to the frame.
+a. The builder must give their preferable width and height of the opening.
+b. A common garage door opening is 2130x4860mm – If the builder does not know the size
+of the opening that they prefer, suggest 2130mm for the height and 60mm clearance for
+the width.
+
+Step 11
+Inserting the ceiling
+The concept behind inserting the ceiling on Vertex is creating the envelope of the roof trusses. So, it is
+important double-check the height of the ceiling and the areas where the ceilings should be considered.
+1) Go to the Ground Floor Ceiling layout.
+
+40 | P a g e
+
+Detailing Manual V3 – 20/05/2025
+
+2) Select ceiling >> SCF structures >> SF – 70mm x 35mm x 0.75mm >> OK.
+
+3) Shape the ceiling on the external side of the external walls, including webbed beams and any
+structure where the trusses will be sitting on.
+
+41 | P a g e
+
+Detailing Manual V3 – 20/05/2025
+
+NOTE:
+The ceiling should always include the porch, alfresco and balconies. Attention to areas where the ceiling
+height is different. It is common to have a raised ceiling on porch areas.
+
+4) Raked ceiling.
+a. Select the ceiling >> Edit Slope >> Select the edge that will be fixed >> Confirm.
+
+b. Type the angle followed by ‘a’ (so it will be 12.5a, 22.5a, 15a...). Another way to do it is
+calculating the pitch, using the tangent of the angle of the pitch. Example, if the pitch is
+12.5 degrees, calculate the tangent of 12.5 degrees: Tan (12.5) = 0.22. So, type 0.22 on
+pitch.
+
+42 | P a g e
+
+Detailing Manual V3 – 20/05/2025
+
+Step 12
+Inserting the roof
+1) Go to Roof layout.
+
+2) Select the eave line, in Roof >> right click >> select the roof overhang according to the
+architectural plans. Pick the biggest roof overhang on the roof. For example, if the eaves are
+mostly 600mm and on one side of the roof the eaves are 750mm, pick the 750mm to draw the
+roof. Then adjust the eaves after the roof is generated. By doing this, the detailer will be able to
+make the below detail: the hips and valleys passing on the corner of the wall (where the eaves
+are different).
+
+43 | P a g e
+
+Detailing Manual V3 – 20/05/2025
+
+3) To shape the eaves, select the exterior lines of the exterior walls >> shape the eaves according to
+the architectural plans >> confirm.
+
+4) Generating the roof:
+a. Select Roof >> Roof Generator
+b. Click on the left-hand side bottom corner of the eave line.
+c. Edit the parameters as follow:
+i. Material Code: ROOF_C89x41_0.75
+ii. Pitch: According to the architectural plans
+iii. Fascia Height: 200
+iv. Plate Height: click in get >> 3D >> Select the external walls.
+v. Skip Eave Height
+vi. Overhang: the overhang used to draw the eaves
+vii. Over the wall height: according to the spreadsheet in Public (Z:) > Resource Library
+> Detailing > Over the wall and Max beam height spreadsheet
+viii. Then go back to Eave Height and click Calculate.
+
+44 | P a g e
+
+Detailing Manual V3 – 20/05/2025
+
+d. Shape the roof on the eave lines >> confirm.
+e. Check if the hips and valleys cross the corner of the external walls.
+
+f.
+
+Exit (pressing ESC or right click Exit) >> Select the roof >> Right click >> Convert Surfaces
+to Roof.
+
+45 | P a g e
+
+Detailing Manual V3 – 20/05/2025
+
+g. Adjust the eave sizes:
+i. Select the side of the roof that the eave will be adjusted >> get the external side
+of the external wall as the reference point >> type the correct eave size.
+ii. Select the lateral slope >> Select Clip >> clip the corner and delete.
+
+46 | P a g e
+
+Detailing Manual V3 – 20/05/2025
+
+h. When having roof in different levels:
+i. Go to 3D.
+ii. Select the part of the roof that should be lifted.
+iii. See on the architectural plans how much it should be lifted. It is normally stated
+as an upstand or showing the portico pitching height.
+
+47 | P a g e
+
+Detailing Manual V3 – 20/05/2025
+
+iv. Move the roof to the height required on the plans. Very often raising the roof to
+the exact amount shown on the plans does not work. So, the detailer needs to
+adjust the height. See below how to adjust the height.
+v. Adjust the roof shape according to the dwg and architectural drawings.
+48 | P a g e
+
+Detailing Manual V3 – 20/05/2025
+
+vi. Identify the slopes in Vertex that are different from the architectural plans.
+
+49 | P a g e
+
+Detailing Manual V3 – 20/05/2025
+
+vii. The architects normally raise part of the roof to keep it at the same level as the
+main roof. So, in the example on the previous page, the selected slope was
+extended. To extend this slope on Vertex, first disconnect the edge that will be
+extended by right clicking on the blue square of that edge and click in
+Disconnect Edge.
+
+50 | P a g e
+
+Detailing Manual V3 – 20/05/2025
+
+viii. Then delete the slope that does not exist on the architectural plan.
+
+51 | P a g e
+
+Detailing Manual V3 – 20/05/2025
+
+ix. Adjust the slope by dragging the corners to the position on the DWG file. If
+needed, add one more point, by right-clicking on the blue square and Add Point.
+
+x. Now, the roof looks like this:
+
+52 | P a g e
+
+Detailing Manual V3 – 20/05/2025
+
+xi. Raise the other slopes that should be raised to the level of the first one that was
+extended.
+
+xii. Now, adjust the slopes on 2D and the roof will be ready.
+
+53 | P a g e
+
+Detailing Manual V3 – 20/05/2025
+
+54 | P a g e
+
+Detailing Manual V3 – 20/05/2025
+
+xiii. Attention to the roof that goes under the raised roof.
+
+xiv. Check all the elevations and the roof layout to make sure the roof is correct.
+
+55 | P a g e
+
+Detailing Manual V3 – 20/05/2025
+
+Step 13
+
+Inserting the trusses in the architectural model
+In 2D Roof layout, use the reference drawing from the ground floor to mark the load bearing walls,
+Manhole and Air Return if located on plans with a rectangle line with a grey color from the RGB Palette
+128.128.128 and place it in layer 2 - Drafting Aux Lines. Doing this it will be visible on the layout sheet
+what load bearing wall the trusses are being supported and locate roof access where trusses can not be
+on the way.
+
+56 | P a g e
+
+Detailing Manual V3 – 20/05/2025
+
+1) In the roof layout, go to Truss >> Trusses.
+
+57 | P a g e
+
+Detailing Manual V3 – 20/05/2025
+
+2) Edit the trusses parameters as follows:
+a. Thickness: SF normally uses 45mm trusses. When occasionally using 70mm or 90mm
+truss, edit the thickness of the trusses here.
+b. Label Type: to roof trusses the label is T.
+c. Use: TRUSS
+d. Panel: TRUSS
+e. Spacing: Use 1200mm for color bond roof, and 600mm for tile roof. If the builder and our
+quote specify different spacing between them, then use the specified spacing.
+f. Offset first truss: the same of spacing.
+g. Offset last truss: the same of spacing.
+
+58 | P a g e
+
+Detailing Manual V3 – 20/05/2025
+
+3) Select the above slope (the roof slopes) >> confirm.
+
+4) Go to 3D >> Select the below slopes (the ceiling) >> confirm.
+
+59 | P a g e
+
+Detailing Manual V3 – 20/05/2025
+
+5) Select the external side of the first external wall or webbed beam >> lock the direction in the
+direction on how the trusses will sit >> select the last external wall or webbed beam >> confirm.
+
+6) Do not need to select the bearing components >> Confirm.
+7) Check the distances between trusses and walls. All the first truncated trusses generated must be
+between 1200mm and 1800mm from the external side of the external wall.
+8) including areas where there is a turn in the external walls. In these areas, Vertex does not do the
+spacing from the external wall automatically, so the detailer must move them manually. Please
+see the following images and steps.
+
+60 | P a g e
+
+Detailing Manual V3 – 20/05/2025
+
+9) Shuffle trusses to place them around any roof access and air conditioning return that might be in
+the project. See example bellow.
+
+61 | P a g e
+
+Detailing Manual V3 – 20/05/2025
+
+10) If trusses were shuffled in the best way possible and it ended up being on top of any of those
+ceiling / roof elements, contact builder and ask if they are happy to move the Manhole or air
+return to the side to suit truss position.
+
+62 | P a g e
+
+Detailing Manual V3 – 20/05/2025
+
+11) Naming trusses
+
+•
+•
+•
+•
+
+The first truncated truss is always located as the primary truss in relation to the pitching point or
+hip end.
+The second truncated truss will always be the one after every first truncated.
+The Third truncated truss will follow the second.
+Full trusses will be all the other trusses.
+
+NOTE:
+The edge distance of a truss, from the external wall, that is supporting its own roof can go up to
+1800mm. So, for these trusses, their edge distance can be between 1200mm-1800mm.
+
+63 | P a g e
+
+Detailing Manual V3 – 20/05/2025
+
+a. To fix the trusses in these areas, copy the last truss before the area and place it with its
+face flush with corner between the valley and the external wall.
+
+64 | P a g e
+
+Detailing Manual V3 – 20/05/2025
+
+b. Edit the size of the truss, bringing its edge to the roof valley, keeping the truss on top of
+the external wall. By doing this, the detailer will avoid clashing between the truss and the
+roof panel that will be created there and will avoid having trusses that are shallow.
+
+c. Now, move the first truss to the area that needs to be edited. Note that when moving the
+truss, the side of the truss that will be picked as reference must be the same side of the
+truss used as reference. Then move 1200mm from that last truss. Then do the same on
+the other side as well See the following image to clarify.
+
+65 | P a g e
+
+Detailing Manual V3 – 20/05/2025
+
+i. The concept behind doing this is to have the maximum distance possible from the
+external wall, so the first truss after an external wall will have the maximum depth
+possible. Otherwise, it would be a very shallow truss which means that the truss
+does not have capacity to support the roof load.
+
+d. After moving the trusses next to the external walls, centralize the ones between them.
+66 | P a g e
+
+Detailing Manual V3 – 20/05/2025
+
+i. Select the trusses >> right click >> move >> pick the middle between these trusses
+(by using D) >> lock the direction >> pick the center between the two trusses on
+the edges.
+
+e. Check the dimensions between trusses. Go to Drafting >> Dimensions >> Dimensioning of
+Walls, Profiles and Trusses
+i. The spacing between trusses center to center must be maximum 1200mm.
+ii. If it is required to have the first truss more than 1200mm from the pitching point,
+add an ICJ.
+
+f.
+
+Check the length of the trusses. If a truss is bigger than 12m, the detailer needs to cut the
+truss on loadbearing wall, move one group of trusses 45mm and rearrange the trusses to
+be centered between the two edge trusses. Note that the first and last trusses must be
+maximum 1200mm from the edge trusses.
+
+g. After all the trusses are positioned in the correct place, select them all (select one >> ctrl
+A) and update.
+
+67 | P a g e
+
+Detailing Manual V3 – 20/05/2025
+
+h. Go to 3D, then check the shape of all trusses. Avoid having trusses too shallow and trusses
+with too many top chords. Cut the trusses over the loadbearing walls to make them in a
+good shape. See one example below.
+
+68 | P a g e
+
+Detailing Manual V3 – 20/05/2025
+
+i.
+
+Do a hip drop on the trusses. The Hip Drop tool allows the perfect space to fit the roof
+panels on top of truncated trusses.
+i. Select all the trusses.
+ii. Right click >> Properties
+iii. Tick Hip Drop and type 90mm.
+iv. OK >> Yes
+
+69 | P a g e
+
+Detailing Manual V3 – 20/05/2025
+
+12) Zero eaves roof
+When a roof has zero eaves in one or more areas, the detailer needs to allow a butt cut on the
+roof in that area, so the facia and gutter installers have enough rafter to connect their fascia
+brackets over the wall once the fascia needs to be outside the cladding.
+a. Go to 3D.
+b. Edit the wall height, by selecting the wall >> right click >> Clip with Roof >> OK >> do the
+same for the lateral walls as well.
+
+70 | P a g e
+
+Detailing Manual V3 – 20/05/2025
+
+c. Where the walls connect, it creates an extra piece. To delete it: select the wall >> right
+click on the point that coming up >> Delete point.
+
+d. Select the roof slope on top of the wall >> right click on the blue square >> Edit Edge Shape
+>> Right click >> edit edge shape >> vertical edges
+
+71 | P a g e
+
+Detailing Manual V3 – 20/05/2025
+
+13) Adding AC Unit
+The idea of creating the AC Unit is to have the location and dimensions exactly as per plans or
+builder manufacturer.
+a. Create a floor structure, using a ceiling panel, with the dimensions that the builder gave
+for the aircon unit plus clearance and position it at least 500mm from the bottom of the
+roof trusses.
+
+72 | P a g e
+
+Detailing Manual V3 – 20/05/2025
+
+14) Box Gutter
+a. Normally the box gutters are detailed on the architectural plans on the section pages.
+Please see the next example. The box gutter has 400mm of width and the depth must be
+confirmed by the builder. The detailer needs to advise the builder that the minimum
+height below the box gutter is 150mm to fit a C section on the side of the truss to reinforce
+it.
+b. After generating the parts, the trusses where the box gutter is must look like the image in
+the next page.
+c. So, at the architectural stage, be aware of the box gutter and decide the heel height of
+the truss according to that. It will be minimum the depth of the box gutter plus 150mm.
+
+73 | P a g e
+
+Detailing Manual V3 – 20/05/2025
+
+15) Check the location of Sky Light, Range hoods and Fireplace Flues and avoid having trusses on
+these locations.
+a. Skylights: the detailer needs to allow an opening on the roof for that.
+
+b. Fireplace flues: avoid trusses on top of these areas.
+
+74 | P a g e
+
+Detailing Manual V3 – 20/05/2025
+
+c. Range hoods: Avoid trusses on top of these areas.
+
+75 | P a g e
+
+Detailing Manual V3 – 20/05/2025
+
+Step 14
+Inserting the structural steel in the architectural model
+The type of structural steel needed for the job will depend on the preliminary markups of the structural
+engineer. After getting the preliminary markups, all structural steel can be found in Component under the
+Modeling tab.
+1. To add structural steel to the model, follow these steps:
+a. Go to Component
+
+a. Open SCF >> Standard Structural Steel >> Pick the required structural steel according to
+the structural engineer’s specifications.
+
+b. Place the structural steel in its position in the dwg then go to the 3D model and adjust the
+position, height, and length.
+
+76 | P a g e
+
+Detailing Manual V3 – 20/05/2025
+
+2. Difference between telescopic and adjustable post
+a. The main difference between telescopic and adjustable post is that telescopic posts can
+be extended on site, and they are completely covered by brickwork, while adjustable
+posts must be cut on site, also they are either exposed or partially covered.
+
+b. Adjustable posts must always be sent to site with at least 500mm longer than the height
+on the model to allow the carpenters to have enough length in case the post needs to be
+connected to the pad footing.
+77 | P a g e
+
+Detailing Manual V3 – 20/05/2025
+
+78 | P a g e
+
+Detailing Manual V3 – 20/05/2025
+
+NOTE:
+Do not adjust the length of the telescopic post or adjustable post in 3D. We don’t know the
+ground level on-site so if you adjust the length of the posts based on the slab level, the post
+might end up shorter when it gets delivered to the site and it will not be able to support the
+beams. The carpenters will just manually cut the post on-site to its required length.
+3. To add one beam on the ground floor:
+a. Go to Profile Menu >> Select Beam >> Select the beam specified by the engineer (Boxed
+Purlin, PFC, etc.).
+
+b. Right click >> PAR >> type the height that the beam must be >> Locating Point >> DIG >> Select
+the point that will be at the chosen height >> Draw the beam in the location specified by the
+engineer.
+
+79 | P a g e
+
+Detailing Manual V3 – 20/05/2025
+
+4. To add one post on the ground floor:
+a. Go to Profile Menu >> Select Column >> Select the beam specified by the engineer >> right
+click >> PAR >> type the height of the column >> DIG >> pick the reference point >> place in
+the position specified >> confirm >> Trim column to beam >> Trim.
+
+80 | P a g e
+
+Detailing Manual V3 – 20/05/2025
+
+5. Add an angle on a beam.
+a. Select the beam >> right click >> hide others >> Profile >> Pick the angle (SF Standard is
+50x50x3mm) >> Ok >> DIG >> Select the corner of the angle then the corner of the beam >>
+lock the direction >> press the direction arrows on the keyboard to flip the angle.
+
+b. Select the beam >> Click in Build Beam >> after the beam is built.
+
+81 | P a g e
+
+Detailing Manual V3 – 20/05/2025
+
+c. Go to the drop-down menu of Build Beam >> Add/ Remove Frame Parts >> Select the angle
+>> confirm.
+
+6. Editing the connections
+a. SF standard is having vertical cleats for structural connections.
+b. When a connection collides with the steel frame, move the cleats 13mm so the nuts won’t be
+colliding with the frames. Same when the nuts of the bolts are on the outside of external
+walls, and they are using cladding.
+82 | P a g e
+
+Detailing Manual V3 – 20/05/2025
+
+c. When connecting a PFC beam to another PFC beam sitting on top of each other, use the below
+cleat.
+
+7. Base plates for posts
+a. Width of the base plate:
+I.
+65x65 SHS – base plate must be 65mm wide.
+II.
+75x75 SHS – base plate must be 75mm wide.
+III.
+89x89 SHS – base plate must be 75mm wide if inside a wall, 89mm SHS if
+exposed.
+IV.
+180 PFC – base plate must be 75mm.
+b. Length of the base plate:
+V.
+SHS`s – the base plate must be the width of the post plus 100mm. For example,
+65x65 SHS, the length of the base plate will be 65+100=165mm. When the base
+plate is an L shape. Then it will be 50mm to each direction (115mm each side)
+c. Identify where the post is located.
+VI.
+Inside a wall – in the corner – Use an L shape base plate, so the plate is hidden
+inside the wall frames.
+
+83 | P a g e
+
+Detailing Manual V3 – 20/05/2025
+
+i.
+
+Go to the 3D model >> Connection Details >> Hot Rolled >> Base Plates
+>> Base plate L (2 holes) >> Select the post >> Confirm >> Pick the bottom
+plate height.
+
+84 | P a g e
+
+Detailing Manual V3 – 20/05/2025
+
+ii.
+
+Edit the base plate parameters.
+a. Plate Height: is the one picked.
+b. Plate Thickness: 10mm (base plates should always be minimum
+10mm thick)
+c. Plate width: size of the SHS + 50mm
+d. Plate length: size of the SHS + 50mm
+e. Leg 1: Follow the width of the base plate rule on page 83.
+f. Leg 2: Follow the width of the base plate rule on page 83.
+g. Bolts: M16x50
+h. Offset: 25mm
+i. X Offset: 0
+j. Y Offset: 0
+
+85 | P a g e
+
+Detailing Manual V3 – 20/05/2025
+
+iii.
+
+VII.
+
+Choose the position of the plate.
+a. The plate must be positioned according to the direction of the
+beam and the direction of the walls. So, the base plate must be
+in the direction of the beam and in the direction of the wall that
+will hide it. See example below.
+
+Inside a wall – in the middle of the wall
+i.
+Pick the base plate.
+
+ii.
+
+Edit the base plate parameters.
+a. Plate Height: is the one picked.
+86 | P a g e
+
+Detailing Manual V3 – 20/05/2025
+
+b. Plate Thickness: 10mm (base plates should always be minimum
+10mm thick)
+c. Plate width: Follow the width of the base plate rule on subitem a
+of item 7).
+d. Plate length: size of the SHS + 100mm
+e. Bolts: M16x50
+f. Offset: 25mm
+g. X Offset: 0
+h. Y Offset: 0
+
+iii.
+
+Choose the position of the plate.
+a. The plate must be positioned according to the direction of the
+walls. So, the base plate must be in the direction of the wall that
+will hide it. See example below.
+
+87 | P a g e
+
+Detailing Manual V3 – 20/05/2025
+
+VIII.
+
+Inside a wall – next to door openings
+i.
+In some cases, there will be one door on one side of the post or even one
+door on each side of the post. In these cases, the detailer CANNOT make
+the base plate in the direction of the door, otherwise it will clash with the
+door, so it will be impossible to install the door.
+
+88 | P a g e
+
+Detailing Manual V3 – 20/05/2025
+
+ii.
+
+In this case, the plate must be in the direction of the only wall attached
+to it with both holes to the same side.
+
+89 | P a g e
+
+Detailing Manual V3 – 20/05/2025
+
+IX.
+X.
+
+Exposed – in the corner – use the L shape base plate.
+Exposed – between two beams – use the straight base plate with the tie down
+on both sides.
+
+8. Garage portal must always be flush with the internal side of the external wall and with at least
+140mm bigger than the opening. This extra space is to allow at least 70mm (90mm if it is a 90mm
+wall) on each side of the opening, that will be filled by a small panel that needs to have 2 separates
+but connected studs. The web of the PFC’s must be facing inwards. Take note, only add garage
+portals if it’s required by the structural engineer.
+a. When adjusting the height and length select the profile and the end plate and move
+them all together.
+
+90 | P a g e
+
+Detailing Manual V3 – 20/05/2025
+
+91 | P a g e
+
+Detailing Manual V3 – 20/05/2025
+
+9. SHS Bracing Panel
+a. The SHS bracing panel has 20kN of bracing capacity. It will only be necessary if the
+engineer requires it. The best location is on the corners of external walls.
+b. Go to Components >> 65/89 SHS Bracing Panel (pick the one according to the wall width
+– 70mm walls use 65 SHS bracing panel, 89mm walls use 89 SHS bracing panel).
+
+92 | P a g e
+
+Detailing Manual V3 – 20/05/2025
+
+c. Place the bracing panel centralized with the wall.
+d. Clip the wall to adjust the frames. The bracing panel must always be the same size
+(2360x1200mm), which means that there will always be a panel on top of it to complete
+the ceiling height and two panels in the middle.
+
+93 | P a g e
+
+Detailing Manual V3 – 20/05/2025
+
+e. Adjusting the tie down bolts when SHS Bracing panel is on the edge of the concrete slab
+(only for 65 SHS Bracing Panel).
+I. Move the bolts to 45mm from the edge of the concrete slab.
+
+94 | P a g e
+
+Detailing Manual V3 – 20/05/2025
+
+10. Add dimensions between the structural steel and the frames.
+a. Change the layer of these dimensions to 250 Red Pen 6
+
+95 | P a g e
+
+Detailing Manual V3 – 20/05/2025
+
+Step 15
+Checking Elevations to compare, heel heights, parapets,
+1) Open the elevations to check all the details and compare it with the 3D architectural model.
+a. Attention to parapet heights (green arrows), joinery heights (red arrows), windows with
+dropped joinery height (green rectangle), ceiling heights, roof pitch (blue circles), roof
+eaves (red rectangles), shape of walls, opening sizes, box gutters, cladding and
+brickwork areas, height of beams, etc…
+
+96 | P a g e
+
+Detailing Manual V3 – 20/05/2025
+
+2) Parapets need to be at least 100mm higher than the SF trusses to allow enough space for roof
+battens and roof sheets.
+
+3) Check if all the corners are shaped with a truss and extend the walls to shape the top of the
+corners.
+
+97 | P a g e
+
+Detailing Manual V3 – 20/05/2025
+
+4) Soffit feature
+a. In some buildings, there is a soffit feature that needs to be framed.
+b. The detailer will need to shape this feature with wall frames and ceiling panels.
+
+98 | P a g e
+
+Detailing Manual V3 – 20/05/2025
+
+5) Timber Feature requirements on Gable End
+a. The detailer will need to discuss with the builder if this timber feature is structural or
+not.
+b. Discuss with the engineer possible solutions for this detail. We had a big problem on site
+with JOB 22738 – Lot 89 Paradise Close, Deebing Heights.
+c. If the builder insists on saying that the feature is non-structural, there will be changes to
+the architecture of the front façade.
+
+99 | P a g e
+
+Detailing Manual V3 – 20/05/2025
+
+6) Dutch gable end
+a. On Dutch gable roofs, the roof panel can have a butt connection with the truss and
+there should be a gap of approximately 500mm between the corner of the roof panel
+and the corner of the gable end.
+
+100 | P a g e
+
+Detailing Manual V3 – 20/05/2025
+
+101 | P a g e
+
+Detailing Manual V3 – 20/05/2025
+
+7) Parti-wall/Firewall cavities
+a. When a project has a parti-wall cavity, no element from one unit should pass to another
+unit. That means that a floor truss, roof truss or beam should never cross the parti-wall
+cavity
+
+102 | P a g e
+
+Detailing Manual V3 – 20/05/2025
+
+Step 16
+Generating parts for Roof Panels
+The roof panels must be generated on the slopes that are perpendicular to the roof trusses. The only roof
+panels that will be created on slopes that are parallel to roof trusses will be Gable End panel and roof
+panel to shape corner eaves and ridges.
+1) To create the roof panels, go to Roof Layout 2D >> Select the slope of the roof that the panels will
+be created >> Panel Break >> Right Click >> Change the panel break direction to vertical, horizontal
+or pick a direction >> Pick the corner of the roof panel as the reference point >> Lock direction >>
+type 2400mm >> do the same on the other side of the panel >> Confirm
+
+103 | P a g e
+
+Detailing Manual V3 – 20/05/2025
+
+NOTE:
+Roof panel dimensions must not be bigger than 2400mm in one direction, and 6000mm in the
+other direction. This is the maximum size we can fit in the delivery trucks when delivering the
+roof panels to the site.
+
+2) With the panel already selected, click on Generate Panels >> Select all 3 panels created by clicking
+on Panel holding Ctrl >> Confirm >> OK.
+
+104 | P a g e
+
+Detailing Manual V3 – 20/05/2025
+
+105 | P a g e
+
+Detailing Manual V3 – 20/05/2025
+
+3) Defining the roof panels
+a. Hip ends.
+i. On hip end roofs, the roof panel will be divided into a minimum of 3 parts. Usually,
+2 panels on the corners and 1 panel in the middle.
+ii. The 2 panels in the corners will be at most 2400mm wide, with rafters at 1200mm
+crs for metal roof, and 600mm crs for tile roof, and a noggin at 150mm from the
+edge of the panel. Also, the top of the 2 corner panels must sit at the top of the
+edge truss so it can be supported.
+
+iii. If the panel in the middle exceeds the size limit, the noggin at the end of the panel
+must be deleted so the panel can be sent flat-packed, but if the middle panel is
+within the size limit, keep the panel as is.
+iv. To delete the noggin at the end of the panel, go to 3D >> Select the pieces that
+are not needed (example the middle panel noggin and the extra rafters created)
+>> Delete.
+
+106 | P a g e
+
+Detailing Manual V3 – 20/05/2025
+
+v. Adjusting the rafters on the corner panels. Select the first rafter >> right click >>
+move >> select the center of the rafter >> lock direction to laterally >> Pick the
+corner of the hip rafter as a reference pressing ‘Q’ >> type 350 >> enter >> select
+the second rafter >> right click >> move >> select the center of the rafter >> lock
+the direction laterally >> press ‘D’ (to place the rafter in the center of other 2
+rafters) >> select the center of the first rafter >> Select center of the third rafter.
+
+107 | P a g e
+
+Detailing Manual V3 – 20/05/2025
+
+4) Move the labels of the Roof Panels to the outside of the building. Select the Roof Panel >> Put the
+mouse pad close to the label, a square will appear >> Select the label >> drag it to the outside of
+the roof.
+
+108 | P a g e
+
+Detailing Manual V3 – 20/05/2025
+
+5) Corner roof panels
+a. Every hip corner of the roof needs roof panels on both sides to shape the corner of the
+roof. The side roof panel is from the corner to the side of the truss closest to it.
+i. Create a Panel Break on the side of the truss >> Generate Panels >> Select Panel
+>> confirm >> Ok >> move the label and adjust the rafters the same way that was
+done on the firs roof panels.
+
+6) Roof panels on the ridge of the roof
+a. The ridge of the roof will need roof panels when the end hip panel overhangs more than
+400mm after the truss that supports it.
+Note:
+Trusses must be shuffled to keep as many 1200mm spacing as possible and support the ridge as a priority.
+Roof panels on the ridge must be considered as a plan B when it is not possible to support ridges with
+trusses.
+
+109 | P a g e
+
+Detailing Manual V3 – 20/05/2025
+
+b. Create the panel breaks on the sides of the trusses and 400mm from the hip >> Generate
+Panels >> move the labels.
+
+7) Adjust connections on roof panels.
+a. Roof panels with different shapes may be generated with connections missing. Then the
+detailer will need create the connections
+i. Create connections going on Connections Details >> Light Gauge Steel >> Select
+the connection that better fits.
+
+110 | P a g e
+
+Detailing Manual V3 – 20/05/2025
+
+8) Fixing roof panels that overlap each other.
+a. There are some cases, mainly when the roof is manually adjusted, when the roof panels
+overlap each other.
+
+b. To fix that, delete the roof panels >> Select the roof slope >> right-click on the square of
+that edge >> Connect to Another Edge >> Select the slope that will be connected to it >>
+select the edge that will be connected >> generate the panels again. Then the panels
+should be generated correctly.
+
+111 | P a g e
+
+Detailing Manual V3 – 20/05/2025
+
+9) Example of roof ridge details that do not need roof panels on the sides of the ridge due to the
+overhang be less than 400mm.
+
+112 | P a g e
+
+Detailing Manual V3 – 20/05/2025
+
+10) Reinforcing rafters
+a. Flag overhangs bigger than 900mm to the engineer and discuss reinforcements.
+b. The SF C89x0.75 roof panel can have a maximum overhang of 900mm with one profile.
+c. If a roof overhang is bigger than that use a boxed section or a back-to-back section to
+reinforce them.
+d. If a roof overhang is bigger than 1.5m, use a C150x1.5mm purlin.
+NOTE:
+Always confirm the overhang limits with the engineer
+
+113 | P a g e
+
+Detailing Manual V3 – 20/05/2025
+
+11) Generate panel drawings.
+a. Select all roof panels >> Open Drawing >> Create Panel Drawing >> Replace or
+Update.
+
+b. Move the panel piece labels to a visible location.
+
+114 | P a g e
+
+Detailing Manual V3 – 20/05/2025
+
+Step 17
+Adjusting the wall heights
+1) Walls and webbed beams that support the roof panels must be extended to the bottom of the
+roof panel.
+a. Select the panel >> Stretch >> Select the roof >> Confirm >> Which end of wall: Top >> To
+which side of roof: Bottom >> OK.
+
+115 | P a g e
+
+Detailing Manual V3 – 20/05/2025
+
+2) Bottom of webbed beams
+a. The bottom of webbed beams will depend on 3 things:
+i. if the beam is designed to be hidden and there is enough depth to make the
+bottom of the webbed beam at 130mm from the top of the rafter. The maximum
+depth of the webbed beam will depend on the pitch and overhang of the roof.
+See SF Standard table for the max beam heights.
+
+b. If the beam is not designed to be hidden, the depth of the beam must be a minimum of
+300mm.
+c. If the bottom of the beam is designed to be of a defined height, get the height from the
+DWG and confirm with the builder.
+
+116 | P a g e
+
+Detailing Manual V3 – 20/05/2025
+
+117 | P a g e
+
+Detailing Manual V3 – 20/05/2025
+
+3) Gaps on raised roofs and raised ceilings.
+a. When there is a raised roof on the plans, it is common to have gaps between the raised
+trusses that must be filled with wall panels.
+
+i. In some cases, the best solution will be to increase the height of the wall frames,
+by extending to the roof. In these cases, normally the detailer will need to clip the
+wall.
+
+118 | P a g e
+
+Detailing Manual V3 – 20/05/2025
+
+ii. The detailer also needs to create a wall panel between trusses to close the gaps.
+These panels must be generated on the Roof Layout and when their panels are
+generated, they will be called RG-1. These RG’s have their bottom height on the
+ceiling height, and they are extended to the bottom of the roof.
+
+b. When there is a raised ceiling on the plans, it is common to have gaps between the raised
+trusses that must be filled with wall panels.
+
+119 | P a g e
+
+Detailing Manual V3 – 20/05/2025
+
+c. Skillion roofs normally have gaps between trusses as well that must be filled with wall
+panels.
+
+NOTE:
+It is essential that when creating wall panels between trusses and “beam pockets” for trusses, the detailer
+needs to allow 5mm clearance for each side of the truss. This will make the trusses fit a lot easier on site,
+otherwise, the carpenters will have a hard time fitting these wall panels in between the trusses. They will
+end up asking for new panels which cost more to the company.
+
+120 | P a g e
+
+Detailing Manual V3 – 20/05/2025
+
+Step 18
+Generating parts for roof trusses
+1) Generate the truncated trusses.
+a. Select all the truncated trusses.
+
+b. Framing Tools
+
+c. Select the Truncated Trusses on SCF Trusses >> Howick FRAMA4200 (45x65x10) >> SCF
+Truncated Truss 45x65, 0.75mm
+
+121 | P a g e
+
+Detailing Manual V3 – 20/05/2025
+
+d. Set the spacing of the webs by going to the Spacing tab >> Input the standard spacing >>
+Refresh.
+i. Spacing for Edge Trusses (First truss from the external wall).
+
+122 | P a g e
+
+Detailing Manual V3 – 20/05/2025
+
+ii. Spacing for succeeding truncated trusses
+
+e. Generate Parts
+
+123 | P a g e
+
+Detailing Manual V3 – 20/05/2025
+
+2) Generate the full trusses.
+a. Select the full trusses.
+
+b. Framing Tools.
+c. Select the Full Trusses on SCF Trusses >> Howick FRAMA4200 (45x65x10) >> SCF Full Truss
+45x65, 0.75mm.
+
+124 | P a g e
+
+Detailing Manual V3 – 20/05/2025
+
+3) Set the spacing of the webs by going to the Spacing tab >> Input the standard spacing >>
+Refresh.
+
+4) Generate Parts
+NOTE:
+Shallow trusses normally cannot have nodes spacing 1800mm because the angle between webs and
+bottom and top chord must be around 40 degrees.
+
+125 | P a g e
+
+Detailing Manual V3 – 20/05/2025
+
+Step 19
+Adjust webs and connections on the Roof Trusses
+ATTENTION: WHEN DOING THE CONNECTION ON TRUSSES (C45 PROFILE) ALWAYS USE THE CONNECTIONS
+IN HOWICK H400 DETAILING. THESE CONNECTIONS ARE MADE WITH RIVETS AND NOT SCREWS. OTHER
+CONNECTIONS ON THESE PROFILES WILL NOT WORK IN THE C45 MACHINE.
+1) Check if there is no clashing between trusses’ top chords and roof panels on the hips. There should
+be no clashing between them. If there is any clashing, the truss was generated wrong. Then
+regenerate the truss, checking if the end cap for top chord if hip drop is 22mm.
+
+126 | P a g e
+
+Detailing Manual V3 – 20/05/2025
+
+2) Change the connection between the top chords of the truncated trusses on hips.
+a. Attention to have the correct combination.
+b. To make the right connection. Go to Connection Details >> Howick H400 Detailing >> C to
+C >> 1050 Triple joint >> Select the top chord >> select the end of the flat top chord and
+the end of the web on the same side of the flat top chord >> OK >> Delete.
+
+127 | P a g e
+
+Detailing Manual V3 – 20/05/2025
+
+c. After creating the right combination, do a swaged connection between the top chord and
+the web that is not connected. Connection Detail >> Howick H400 Detailing >> 1010
+Swaged Joint >> Select the top chord, select the end of the web >> confirm >> ok>> move
+the web 70mm away so there is no clashing between webs.
+
+128 | P a g e
+
+Detailing Manual V3 – 20/05/2025
+
+3) Adjusting webs and connections on truncated trusses on valleys
+a. There are two types of truncated trusses in valleys. The first one is when the truss is
+composed of mostly truncated parts, and the other type is when the truss is mostly
+composed of full truss parts.
+b. Trusses Composed of mostly Truncated Parts.
+
+i. Make a swage connection between the top chord of the truncated truss to the top
+chord of the full truss.
+
+129 | P a g e
+
+Detailing Manual V3 – 20/05/2025
+
+ii. Correct the existing connections and make connections if there are any mixing
+connections.
+
+130 | P a g e
+
+Detailing Manual V3 – 20/05/2025
+
+iii. Manually adjust the webs according to the appropriate standard spacing while making
+sure the angle between the webs and the chords are not less than 40 degrees.
+
+NOTE:
+The concept to adjust webs is to always have the webs continuously connected, so there should not be a
+break between the webs. Also, the space between the nodes can never be bigger than 1800mm.
+
+131 | P a g e
+
+Detailing Manual V3 – 20/05/2025
+
+NOTE:
+The webs do not need to be perfectly even, but the angle must never be less than 40 degrees. The detailer
+must also avoid having angles bigger than 60 degrees as well. The only time that the detailer does not
+have the option of making the angle smaller than 60 degreed is when the truss is too high and the spaces
+between the nodes cannot be bigger than 1800mm.
+iv. Check if there is clashing between the webs. If there is clashing, manually move the
+webs and make sure all nodes are at least 70mm away from each other.
+
+NOTE:
+The software must always automatically create vertical webs on support points. In some cases, the
+vertical will clash with the connection between 2 top chords. In these cases, it is fine to move the top of
+the vertical web just enough to avoid clashing.
+
+132 | P a g e
+
+Detailing Manual V3 – 20/05/2025
+
+v. Create a vertical where there is a cantilever top chord on valleys.
+• Copy one of the webs and make the copied web vertical by aligning it to
+the axes.
+
+•
+
+Move the side of the web to the end of the cantilevered top chord, and
+make sure the unlipped side of the web is facing outside the truss. Use
+Mirror if the lipped side of the web is facing outside the truss.
+
+•
+
+Redo the connection by using a Swaged Corner Low Pitch connection
+(Same connection for the apex of the truss).
+
+133 | P a g e
+
+Detailing Manual V3 – 20/05/2025
+
+c. Trusses Composed of mostly Full Truss Parts.
+
+i. Create a vertical at the end of the cantilevered top chord and make a Swaged Low Pitch
+Connection to connect the top of the vertical to the cantilevered top chord and make
+a Swaged Connection to connect the bottom of the vertical to the bottom chord of the
+truss. Keep in mind that the unlipped side of the vertical must be facing outside the
+truss.
+
+134 | P a g e
+
+Detailing Manual V3 – 20/05/2025
+
+ii. Make a Notched connection between the created vertical and the truncated top chord
+and adjust the webs of the truncated part of the truss.
+
+iii. Copy the truss top chord using the center of the node as reference and move it down
+to the center of the connection between the vertical and the top chord of the
+truncated part and make a triple connection between the webs.
+
+135 | P a g e
+
+Detailing Manual V3 – 20/05/2025
+
+iv. Make a Swaged Connection between the first web and the lowered top chord and
+make a Swaged connection between end of the lowered top chord and the second
+web (Mirror the webs if necessary).
+
+136 | P a g e
+
+Detailing Manual V3 – 20/05/2025
+
+v. Adjust the webs of the Full Truss part while keeping in mind the following:
+• Nodes must be at least 70mm away from each other to avoid clashing.
+• There must not be breaks between webs.
+• Nodes cannot be spaced more than 1800mm.
+• Web angles must not be less than 40 degrees and not more than 60
+degrees.
+• Create connections for missing connections and correct any incorrect
+connections.
+
+NOTE:
+Vertex automatically generates vertical webs if there is a load-bearing wall under the truss.
+
+4) Avoid clashing on raised roof.
+a. There is always an area on a raised roof where the raised roof collides with the main roof.
+In this area, SF has the following solution.
+i. The last rafter before the junction must be at least 90mm from the roof panel below.
+ii. Draw a vertical line under the first truss tail and check if it is more than 90mm from
+the top of the roof panel below.
+
+137 | P a g e
+
+Detailing Manual V3 – 20/05/2025
+
+iii. If there is more than 90mm, do not use a roof panel from the truss to the junction.
+iv. If there is less than 90mm, use a roof panel from the truss to the junction, but the tails
+of the truss and roof panel must be adjusted.
+
+5) When there is a break on the top chords, there must always be webs supporting both sides of the
+top chord.
+
+138 | P a g e
+
+Detailing Manual V3 – 20/05/2025
+
+6) When there are some cut trusses, the following issue may come up. There is a small top chord
+shaping the roof and the flat top chord does not have space to connect to the vertical web. In this
+case, delete the small top chord and continue the top chord of the truss beside it. Then connect
+the flat top chord to the vertical web.
+
+139 | P a g e
+
+Detailing Manual V3 – 20/05/2025
+
+7) Adjust the truss that supports the AC unit.
+a. Go to 3D architectural model >> select the AC unit that was done on Step 16 (Item 9) >>
+right click >> Set visibility >> select Roof framing >> OK >> go to 3D structural model and
+the AC unit must be there.
+
+b. Select the truss that will support the AC unit and the Ac unit >> right click >> hide
+others.
+c. Select view from Model >> select the front face of the AC unit.
+
+140 | P a g e
+
+Detailing Manual V3 – 20/05/2025
+
+d. Copy the bottom chord of the truss to the bottom of the AC unit >> mirror the copied
+chord.
+
+e. Make a swaged connection on the vertical webs on top of the loadbearing wall or on the
+top chord.
+
+141 | P a g e
+
+Detailing Manual V3 – 20/05/2025
+
+f.
+
+Cut the webs that cross the copied chord.
+
+g. Make swaged connections to the bottom webs and notched connections on the top
+webs.
+
+h. Adjust the bottom webs so they are equally spaced.
+NOTE:
+DO NOT FORGET TO REDO ALL TRIPLE CONNECTIONS, IT WILL CAUSE PROBLEM DURING
+PRODUCTION IF YOU FORGET TO DO IT NOW.
+
+142 | P a g e
+
+Detailing Manual V3 – 20/05/2025
+
+i.
+
+Copy the chord to the top of the AC unit >> mirror >> redo the connections >> Adjust the
+webs.
+
+j.
+
+Attention to avoid clashing between the webs.
+
+NOTE:
+THE ONLY TIME A JOB WILL NEED MORE THAN ONE TRUSS MODIFIED BECAUSE OF AN AC UNIT IS WHEN
+THE AC UNIT IS LONGER THAN 2400MM ON BOTH DIRECTIONS.
+
+143 | P a g e
+
+Detailing Manual V3 – 20/05/2025
+
+8) Adjust the trusses that have a box gutter on their ends.
+a. Copy the vertical web to be 400mm from the end of the truss >> connect the new vertical
+to the top chord with a swaged corner connection >> move the first diagonal web to
+connect it with the top chord (use “e” on the key board to lock the direction on the top
+chord direction) >> create a swaged connection between the web and the top chord >>
+copy the bottom chord to the height agreed with the builder to be the bottom of the box
+gutter (remember that this height must be minimum 150mm from the bottom of truss)
+>> mirror the second bottom chord >> connect the second bottom chord with the first
+vertical web with a swaged corner connection and to the second vertical web with a
+notched connection >> create a swaged connection between the first bottom chord and
+the second vertical web.
+
+b. The shallow part created for the box gutter creates a weak spot on the truss, so it must
+be reinforced with a C150x1.9mm purlin (flag this detail to the engineer).
+i. To create a C150 purlin attached to the truss: Select the truss >> Add Profile >> HW_C
+>> C15019.
+
+144 | P a g e
+
+Detailing Manual V3 – 20/05/2025
+
+145 | P a g e
+
+Detailing Manual V3 – 20/05/2025
+
+ii. Place the profile from the end of the truss to the first node with a diagonal web
+(remember to use the direction arrows to turn the profile while you are creating it) >>
+move it to the side of the truss and flush with the bottom of the truss.
+
+iii. The height of the box gutter must be checked with the builder to suit the builder’s
+requirement (normal boxed gutters vary the height from 150mm to 300mm).
+
+146 | P a g e
+
+Detailing Manual V3 – 20/05/2025
+
+9) Gable end trusses must have verticals at 600mm crs to allow support for the cladding.
+a. Copy the first vertical web to 600mm << redo connections << copy this new piece at
+600mm crs until the end of the truss >> Redo connections >> Adjust diagonal webs by
+redoing their connections and moving them.
+
+10) When a truss is connected to a beam or wall with a butt connection (in shear), create a flange tab
+on the connection.
+
+147 | P a g e
+
+Detailing Manual V3 – 20/05/2025
+
+a. Choose a swaged corner connection >> select the horizontal chord first >> confirm >> and
+then the vertical one >> confirm >> change Flange length to 66mm >> OK >> Delete.
+
+11) After all the trusses and roof panels are created and adjusted, it is important to check if all the
+corners are shaped with roof panels and trusses. Also, check the encounter of hips and ridges are
+properly shaped and supported.
+
+148 | P a g e
+
+Detailing Manual V3 – 20/05/2025
+
+12) Create the dimensions on the roof layout.
+a. Create the dimensions for trusses.
+i. Draw a dashed line form the external side of the external wall (where the carpenter
+will attach his measurement tape). Remember to get an easier reference point for
+the carpenter to attach their measure tape.
+
+149 | P a g e
+
+Detailing Manual V3 – 20/05/2025
+
+ii. Create truss to truss dimensions showing the spacing between them using Chain.
+
+150 | P a g e
+
+Detailing Manual V3 – 20/05/2025
+
+NOTE:
+Roof panels only need dimensions if they are sent to the site flat-packed.
+
+iii. The trusses dimensions and dashed lines to be layer 247 Red Pen 3
+iv. The roof panel dimensions and dashed lines to be layer 252 Red Pen 8
+13) ICJ
+a. Only make an ICJ layout if your job is using ICJs for its ceiling system.
+b. Got to Ground Ceiling Deck Layout.
+
+c. Add C45-65-0.75 ICJ profile.
+i. Click on Profile >> Select HW_C >> C45-65-0.75 >> Move the piece and right click to
+have the opening of the C section facing up >> Place the section on top of the wall.
+
+151 | P a g e
+
+Detailing Manual V3 – 20/05/2025
+
+d. Place the C45-65-0.75 profiles in between trusses with spacing of 600mm internally and
+450mm externally.
+i. For external areas such as alfresco and porch, place them at 450mm starting from
+the external side of the wall. When trusses are at 1200 centers, place 2 x ICJ in
+between trusses.
+
+NOTE:
+ICJs are not needed if the trusses are at 450mm centers.
+ii. For internal areas, place them at 600mm starting from the first truss. When trusses
+are at 1200 centers, place 1 x ICJ in between trusses.
+
+152 | P a g e
+
+Detailing Manual V3 – 20/05/2025
+
+NOTE:
+ICJs are not needed if the trusses are at 600mm centers.
+
+e. Select the ICJ profile > Click Build Beam > Change label into ICJ-1, ICJ-2… etc.
+ICJs with the same length have the same label.
+f. Add dimensions to the ICJ Layout showing the length of the ICJ.
+
+Step 20
+Generating the Wall Panels
+1) Add panel breaks to the walls.
+a. Walls longer than 6m need a panel break. Preferably, the panel breaks will be on the wall
+junctions or under a truss if there is no wall junction close by.
+b. Use the roof layout on the ground floor layout as reference to visualize truss’s locations
+and place panel break under them when needed.
+
+153 | P a g e
+
+Detailing Manual V3 – 20/05/2025
+
+c. Select the wall >> click in panel break.
+
+154 | P a g e
+
+Detailing Manual V3 – 20/05/2025
+
+d. Place the panel break on one side of the junction.
+
+e. The panel break must be spaced less than 6m from each other.
+
+f.
+
+When there is a junction where the detailer needs to place a panel break that is next to
+an opening, place the panel break on the side that is opposite to the opening.
+
+155 | P a g e
+
+Detailing Manual V3 – 20/05/2025
+
+ATTENTION TO THE INTERNAL WALLS. THEY ALSO NEED PANEL BREAKS WHEN THEY ARE BIGGER THAN
+6.2M.
+2) Changing the thickness of a panel break
+a. When there is a post in the middle of a panel, it is necessary to create a panel break
+with the thickness of the post.
+i. Select the panel break >> right click >> Properties >> Cut Out Width: type the
+thickness of the post plus 2.5mm of clearance each side>> Ok.
+
+3) Generating the panels
+a. Select all the external walls >> Click in Generate Panels >> Change Corner details to
+Clockwise >> Change “Set panel label using” to Wall type >> Exterior panel: E-1 >> Interior
+panel >> I-1 >> OK.
+b. Change the default settings according to the design you are detailing (Low set or high set)
+
+156 | P a g e
+
+Detailing Manual V3 – 20/05/2025
+
+157 | P a g e
+
+Detailing Manual V3 – 20/05/2025
+
+c. Do the same for the internal walls.
+d. Check if the panels were created in a nice order and if small panels were also created.
+
+e. Also check if the panel labels are placed on the best side of the wall for the carpenters to
+read the plan. In many cases, even if the label is on the best side of the wall, the detailer
+will need to move slightly the labels to be clear to read.
+i. Select the label >> click on the square that appears on the arrow >> move label.
+
+158 | P a g e
+
+Detailing Manual V3 – 20/05/2025
+
+ii. If a panel has a clearer area on the opposite side, delete the panel, flip the wall,
+and create panel again.
+
+159 | P a g e
+
+Detailing Manual V3 – 20/05/2025
+
+160 | P a g e
+
+Detailing Manual V3 – 20/05/2025
+
+4) Renaming the panels
+Follow the below table for the Standard SF panel names:
+Label
+E-1
+I-1
+B-1
+T1
+F-1
+R1
+RG-1
+C1
+BH-1
+BF-1
+Be1
+P1
+
+Description
+External Walls
+Internal Walls
+Webbed Beams
+Trusses
+Filler Panels
+Roof Panels
+Roof Fillers
+Ceiling Panels
+Bulkheads
+Bath Frames
+Structural Beams
+Structural Posts and Columns
+
+161 | P a g e
+
+Detailing Manual V3 – 20/05/2025
+
+Step 21
+Generating the parts of the frames
+1) Select all the wall panels >> Generate Parts
+
+2) Check all the wall frames before start adjusting the parts.
+a. Check if there is no collision between panels.
+b. Double-check the opening sizes, header height and sill height.
+i. In some cases, Vertex creates a stud in the end of the opening that is not
+required.
+
+162 | P a g e
+
+Detailing Manual V3 – 20/05/2025
+
+Step 22
+Adjusting the parts of the frames
+1) If the software automatically creates these extra noggins, please take a screenshot, and send it to
+Vertex with the file of the job and the current custom folder asking them to fix the framing tools
+for that specific panel custom folder. Then delete the noggins.
+
+2) Create verticals under the trusses on lintels and webbed beams.
+a. Select the panel and the trusses on top of the lintel >> right click >> hide other.
+163 | P a g e
+
+Detailing Manual V3 – 20/05/2025
+
+b. Select one of the jamb studs >> right click >> copy >> pick the center of the stud >> lock
+direction horizontally >> place it under the truss >> make a swaged connection between
+the bottom track of the lintel and the bottom of the stud.
+
+164 | P a g e
+
+Detailing Manual V3 – 20/05/2025
+
+ATTENTION TO THE TYPE OF CONNECTIONS USED HERE. ON WALL FRAMES MADE OF 70 OR 90MM
+PROFILES THE CONNECTIONS ARE MADE OF SCREWS AND DIMPLES. YOU MAKE THESE CONNECTIONS ON
+CONNECTION DETAILS >> LIGHT GAUGE STEEL >> C TO C. IF YOU USE A DIFFERENT CONNECTION HERE, IT
+WILL CAUSE PROBLEMS DURING PRODUCTION.
+
+c. Adjust the webs of the lintels. Delete the webs >> go to Framing Accessories (there should
+be a Framing Accessories shortcut on your tool bars) >> Header >> Truss Lintel. The
+maximum web space will depend on the angle that the webs will have (ideally between
+40 and 50 degrees) >> select the panel >> click on the left-hand side of the lintel >> delete
+the blue ball.
+
+165 | P a g e
+
+Detailing Manual V3 – 20/05/2025
+
+d. In some cases, the trusses will be close to the web joint but not exactly on top, if this
+distance is more than 100mm add to the panel drawing a 1mm lintel plate note.
+
+166 | P a g e
+
+Detailing Manual V3 – 20/05/2025
+
+3) Check if all the loadbearing walls have studs under all trusses. The best way to do that is selecting
+all the load bearing walls (external and internal) >> right click >> hide others >> go to Model >>
+Select Roof >> right click >> Restore.
+
+167 | P a g e
+
+Detailing Manual V3 – 20/05/2025
+
+Then you can check if all the trusses have studs under them
+168 | P a g e
+
+Detailing Manual V3 – 20/05/2025
+
+4) Checking plaster studs
+a. All corners must have a stud on both sides then the plasterboards can be screwed.
+Except for duct shafts
+
+b. These studs should be automatically generated by the software but sometimes,
+depending on the combination of factors, the software does not create them
+automatically. So, the detailer needs to add a stud in the corner. Copy one stud to the
+corner.
+
+c. For duct shaft walls, the plaster studs are not necessary internally because there is no
+plasterboard on these areas. So, the detailer must delete these studs.
+169 | P a g e
+
+Detailing Manual V3 – 20/05/2025
+
+d. When you find situations where the external finish is brick work or rendered brick on
+corners, we do not need to add plaster stud as long as there is no stud under truss
+required, so we can save material.
+
+170 | P a g e
+
+Detailing Manual V3 – 20/05/2025
+
+171 | P a g e
+
+Detailing Manual V3 – 20/05/2025
+
+5) Then there is an opening next to the end of the panel, Vertex prioritizes the jamb studs over the
+end stud. So, the detailer needs to fix the end of the panel by moving, mirroring, and redoing
+the connections of that stud.
+
+172 | P a g e
+
+Detailing Manual V3 – 20/05/2025
+
+6) Another problem that may occur is when there is an opening that is 35mm from the end of the
+panel. In this case, the end stud is also the jamb stud so its web must be facing the end of the
+panel. However, this stud must be boxed to allow the carpenters to install the door.
+a. To create the box stud, go to Framing Accessories >> Studs >> Box Stud >> select the
+stud that must be boxed >> confirm >> delete the blue ball.
+
+173 | P a g e
+
+Detailing Manual V3 – 20/05/2025
+
+b. Adjust the box section to be only on the opening >> create service holes on top, bottom,
+and middle of the box section to allow access for the carpenters to screw the panels
+
+Service holes: go to connection details >> Light Gauge Steel >> Tools >> Service Holes >>
+select the box section >> place the service holes where the screws for the box section
+are >> confirm.
+
+174 | P a g e
+
+Detailing Manual V3 – 20/05/2025
+
+7) There are some openings where the lintel is butt connected to the wall frame. In these cases, the
+software will generate an end stud from the ground to the bottom of the lintel. The detailer will
+need to cut the stud, move, and redo the connection.
+a. In the example below the opening must be 1000mm, but with the end stud, the opening
+is smaller.
+b. The SF recommendation is to cut the stud and move it, so the carpenters on site know
+that it needs to be removed and the panel still stable for transport.
+
+175 | P a g e
+
+Detailing Manual V3 – 20/05/2025
+
+8) Stiffen up the non-loadbearing bulkheads with one diagonal in the middle of the frame.
+a. Select the panel >> right click >> edit parts >> framing accessories >> Bracing >> (2000)
+Brace – plate to blocking >> select the panel >> click on the bottom corner first then top
+corner >> delete the blue ball.
+
+176 | P a g e
+
+Detailing Manual V3 – 20/05/2025
+
+9) Making Beam Pockets.
+a. Corner Beam Pockets
+i. Leave a gap between the beam pocket and webbed beam by cutting the top chord
+of the wall where the webbed beam will go into and lower the detached top chord
+up to the base of the webbed beam.
+
+ii. Do a corner swaged connection for the top of the wall panel, and a notched
+connection for the beam pocket base.
+
+177 | P a g e
+
+Detailing Manual V3 – 20/05/2025
+
+iii. Move the webbed beam inside the beam pocket and leave a 2.5mm allowance
+on both sides of the webbed beam.
+
+iv. Delete the verticals that do not have a truss above it and generate the webs.
+
+178 | P a g e
+
+Detailing Manual V3 – 20/05/2025
+
+b.
+
+Beam Pocket Inside a Wall
+i. Repeat steps i-iv in making corner beam pockets.
+
+ii. Add a stud under the beam pocket base for a stronger support. The additional
+stud must be next to one of the studs supports and it must be placed back-toback so the carpenters on site can screw the two studs together.
+
+179 | P a g e
+
+Detailing Manual V3 – 20/05/2025
+
+10) Adjust the lintels for openings bigger than 3.5m
+
+a. When an opening is bigger than 3.5m, it is necessary to adjust the bottom plate of the
+lintel to reinforce it for both deflection and lateral load, and the opening must have a
+minimum of 4 studs on each side.
+b. Select the bottom plate of the lintel >> right click >> copy >> pick the bottom line as
+reference >> lock direction vertically >> pick the top line of the bottom plate as a
+reference (using Q) >> type 3 (it will create a gap between bottom plates of 3mm) >>
+Enter >>ESC.
+
+c. Redo the lintel truss: Delete all webs>> Framing Accessories >> Header >> Trussed Lintel
+>> Inverted >> Ok.
+
+180 | P a g e
+
+Detailing Manual V3 – 20/05/2025
+
+d. Make the bottom chord boxed – add a lip cut and service hole every 300mm centers.
+
+181 | P a g e
+
+Detailing Manual V3 – 20/05/2025
+
+11) Garage door openings
+a. Garage door openings should follow the same rule of openings bigger than 3.5m.
+Additionally, they always need 2 vertical studs in the middle of the lintel to attach the
+garage plate.
+b. The verticals in the middle of the lintel must be 550mm wide from outside to outside.
+
+12) Parapet Detail
+a. Look at the detail on Page 50 of the Detailing Folder (Blue Folder)
+b. Check Step 15 of this manual.
+
+13) Adjust the frames around structural steel.
+a. Around garage portals
+i. The frames around the garage portal need to have the following elements:
+1. 2 small panels with 2 studs and a middle noggin inside the portal (red
+arrows)
+2. A lintel below the PFC beam with the garage plate area (green arrow)
+and double bottom chord with small vertical at 600mm (gold arrow)
+3. Frames on the outside of the portal to continue the wall.
+
+182 | P a g e
+
+Detailing Manual V3 – 20/05/2025
+
+i.
+
+All these panels must be the same width as the wall.
+a. If the wall is 70mm and the portal is a 180 PFC with 230PFC (75mm
+flanges) the 5mm extra of the flange must be outside of the house.
+b. If the wall is 70mm and the portal is a 180 PFC with 250PFC (90mm
+flanges) the 20mm extra of the flange must be outside of the house (if
+the outside is brickwork). If there is cladding or hebel (AAC) on it, the
+detailer needs to ask the builder to change the wall from 70mm to
+90mm.
+b. Around internal portals
+i. Check if the frame has 2.5mm of clearance from the posts. This allows a space
+on site for the carpenters to play.
+
+183 | P a g e
+
+Detailing Manual V3 – 20/05/2025
+
+ii. Change the connection of the base plate of the panel that collides with the base
+plate of the posts. Change it to a notch connection.
+
+c. Around SHS Bracing Panels
+There is now a SHS Bracing Panel with frames on the Components. But the steps below are
+how it was done in case it needs to be changed.
+i.
+
+As shown on Step 14, Item 9, subitem d, the frames around the SHS Bracing
+Panel will be already cut and when the parts are generated, they will look like
+the image below.
+
+184 | P a g e
+
+Detailing Manual V3 – 20/05/2025
+
+ii. So, the detailer will need to adjust the frames, so they fit and have the studs at
+600mm maximum.
+iii. The middle stud originally generated is already 600mm from the edges of the
+Bracing Panel, so copy it to the frame above.
+
+iv. Delete the middle noggins and the service holes and redo the connections of the
+corners.
+
+185 | P a g e
+
+Detailing Manual V3 – 20/05/2025
+
+v. Now create a 3mm clearance from the SHS’s to the frame
+
+186 | P a g e
+
+Detailing Manual V3 – 20/05/2025
+
+14) Middle noggin connections to jamb studs
+a. The middle noggin should always be connected to the last jamb stud with a swaged
+connection and the other jamb studs connected to the noggin with a continuous
+connection.
+
+187 | P a g e
+
+Detailing Manual V3 – 20/05/2025
+
+Step 23
+Creating the ceiling panels
+1) Select all the ceiling panels created >> Generate Panel >> Select the panel >> confirm >> Select
+one stud of the ceiling panel to check the profile (it must be C70-35-0.75).
+
+188 | P a g e
+
+Detailing Manual V3 – 20/05/2025
+
+Step 24
+Generating the parts of the bath frames
+1) When generating the panels for the bath frame, always call the ceiling panel BF-1 and the wall
+panels that shape the bath frame as BF-2, BF-3 and BF-4 (when needed more than 1 frame). Also,
+always make the labels of the walls to the outside of the bath frame.
+
+2) After generating the frames, add 2 noggins to the length and 1 noggin to the width to connect the
+studs on the ceiling panel.
+
+189 | P a g e
+
+Detailing Manual V3 – 20/05/2025
+
+3) Add service holes to allow the carpenters to screw the ceiling panel to the wall frames around the
+bath frame. So, the service holes must be only on the sides that will be connected to the walls.
+There must be 4 service holes to the length and 2 service holes to the width.
+
+4) Add a diagonal to the bath frame to stiffen it up.
+
+190 | P a g e
+
+Detailing Manual V3 – 20/05/2025
+
+5) On the walls supporting the bath frame, add 2 noggins.
+a. 1 noggin exactly above the bath frame – it will be for plasterboard.
+b. 1 nogging in the middle of the bath frame for the carpenters to screw the bath frame to
+the wall.
+
+6) Add one plaster stud to the side of the bath frame.
+
+191 | P a g e
+
+Detailing Manual V3 – 20/05/2025
+
+Step 25
+Generating the K braces
+1) The number and position of the k braces should be determined by the structural engineer (1 K
+Brace = 2.3kN).
+2) Avoid having k braces in the wall that have pipes for showers, fridges, and taps.
+
+3) Prefer placing the k braces where the bays (space between studs are 600mm) – this gives more
+bracing capacity to the k brace and allows the detailer to use a k brace instead of a w brace.
+4) Always check the connection between the k brace and the studs – the connection should
+preferably be swaged (notched only when swaged is not possible), and the angle between the
+brace and the stud cannot be too small.
+5) To create the k brace, go to Framing Accessories >> Bracing >> (2007) K Brace, plate to stud >>
+select the panel >> tick Bottom race faces up >> Ok >> select first the bottom corner then the
+top corner always crossing the middle noggin of the panel.
+NOTE:
+NEVER DELETE THE BLUE BALL OF THE K BRACE – IT CREATES THE MACRO THAT SHOWS WHERE
+THE K BRACE IS IN THE LAYOUTS
+
+192 | P a g e
+
+Detailing Manual V3 – 20/05/2025
+
+193 | P a g e
+
+Detailing Manual V3 – 20/05/2025
+
+6) When doing multiple k braces in one panel, always put the k braces in a row, without skipping
+bays. By doing this, less tie downs will be necessary on site.
+
+7) The angle of the k brace is very important to be considered. There are situations where a w
+brace suits better than a k brace.
+a. When the k brace is created check the connection between the k brace and the stud. If
+the dimple is out of the stud, redo the connection by using a swaged joint under Howick
+Detailing.
+
+194 | P a g e
+
+Detailing Manual V3 – 20/05/2025
+
+b. If the dimple is still out of the stud, a W Brace will be needed.
+195 | P a g e
+
+Detailing Manual V3 – 20/05/2025
+
+8) Generating a w brace
+a. Framing Accessories >> W Brace >> select the panel >> bottom brace faces up >> pick
+the bottom corner then the top corner.
+
+196 | P a g e
+
+Detailing Manual V3 – 20/05/2025
+
+9) Always (when possible) make swaged connection instead of notch connections.
+
+197 | P a g e
+
+Detailing Manual V3 – 20/05/2025
+
+Step 26
+Add noggins, niches, and shelving studs.
+The noggins’ height should always be from the ground to the middle of the noggin and the length should
+be enough to attach what the noggin is supporting.
+NOTE:
+When a noggin or a shelving stud crosses a k brace, the notch must be on the noggin, never on the k
+brace. Creating a notch on the k brace weakens the bracing capacity.
+1) Towel rail noggins
+
+2) Toilet roll holder noggins
+
+198 | P a g e
+
+Detailing Manual V3 – 20/05/2025
+
+3) Dryer noggins
+
+4) TV noggins
+
+199 | P a g e
+
+Detailing Manual V3 – 20/05/2025
+
+5) Niches
+a. Shower niches
+
+200 | P a g e
+
+Detailing Manual V3 – 20/05/2025
+
+b. Niches for recessed walls
+
+201 | P a g e
+
+Detailing Manual V3 – 20/05/2025
+
+6) Shelving Stud
+a. The shelving studs are studs to attach the shelvs on robes and linens. These shelving studs
+must be at 300mm (center of the stud) from the back wall of the robe or linen. Note that the
+notch is always on the shelving stud, never on the k brace.
+
+7) Adding lipped plate
+If the openings in you project require a lipped plate, add it to the model so carpenters on site can
+visualize it on vertex showroom.
+
+202 | P a g e
+
+Detailing Manual V3 – 20/05/2025
+
+203 | P a g e
+
+Detailing Manual V3 – 20/05/2025
+
+Step 27
+Checking the collision between structural steel, roof trusses, roof panels, ceiling panel,
+and wall frames
+Because most of the elements are created in 2D and in different layouts, some elements may be
+clashing. So, it is important to check the 3D model to make sure that there is no clashing between
+elements.
+1) Structural Steel and frames
+a. Check the interaction between posts and frames.
+i. If a frame is colliding with a post, select the frame, move the end of the panel (if
+you try and the software does not allow you to do so, right click on the square
+>> disconnect edge >> move), then regenerate the parts and/or adjust the
+frame.
+
+204 | P a g e
+
+Detailing Manual V3 – 20/05/2025
+
+b. Check the interaction between beams and frames.
+i. Change the panel and regenerate the parts.
+
+205 | P a g e
+
+Detailing Manual V3 – 20/05/2025
+
+c. Check if the hips and valleys cross the corner of the wall frames and if both roof panels
+are supported.
+
+d. Adjusting zero eaves
+i. Extend the rafter to the limit of the external wall and make sure the external
+wall is supporting the rafter.
+ii. This detail allows the fascia and gutter installers to install the fascia bracket
+passing the claddingon this area.
+iii. Double-check with the builder if the other rafters that are aligned to the
+extended ones need to be extended as well. The problem of doing this is that
+the eave size will change slightly.
+
+206 | P a g e
+
+Detailing Manual V3 – 20/05/2025
+
+Step 28
+Generating the panel drawings
+1) Generating wall panel drawings
+a. Go to GF layout >> select all wall panel (internals and externals) >> Create Panel
+Drawing >> OK.
+
+2) Write a note to add angles for Niches on external walls only. Draw a dashed line in the area
+where the angles will be placed and a note saying “Add 30x30 angle” on the side opposite to the
+shower side.
+
+207 | P a g e
+
+Detailing Manual V3 – 20/05/2025
+
+3) Check the size of the frames. The dimensions of a panel cannot be bigger than 6100mm on one
+direction and 3400mm in the other direction. So, a wall panel must always have at least one
+dimension smaller than 3400mm.
+4) Select the structural steel labels and create Panel Drawings >> Use the PFC or the SHS Drawing.
+
+a. Add the dimensions and views to make the drawing clear to the welder. He will need the
+dimensions of the holes, dimensions from the center of the holes to the edges of the
+plates, dimension of the plates, dimensions of the posts and beams, dimensions from
+stiffener to the end of the beams, etc.
+b. If the structural steel will be connected to each other, make a separate sheet showing
+the structural steel connections.
+
+208 | P a g e
+
+Detailing Manual V3 – 20/05/2025
+
+5) Select all the ceiling panels >> Create Panel Drawing >> OK.
+
+6) Do the same for the Roof Panels and Trusses
+7) Attention to have all the drawings created.
+a. Check if all the structural posts and beams have a drawing.
+209 | P a g e
+
+Detailing Manual V3 – 20/05/2025
+
+b. Check if all the wall panels have a panel drawing, including wall panel that may be in the
+roof layouts (for examples beams and Roof Fillers)
+c. Check if all the roof panels have drawings.
+d. Check if all the trusses have drawings.
+e. Check if all ceiling panels have drawings.
+
+210 | P a g e
+
+Detailing Manual V3 – 20/05/2025
+
+Step 29
+Renaming the Roof Panels and Trusses
+1) Renaming the Labels
+a. On the Roof layout, go to Output >> Change label.
+
+b. Select the trusses according to the order you want >> confirm >> First number: T1 >> OK
+
+211 | P a g e
+
+Detailing Manual V3 – 20/05/2025
+
+c. Follow the same steps for the roof panels.
+
+212 | P a g e
+
+Detailing Manual V3 – 20/05/2025
+
+Step 30
+Generating the SF Plans for the engineer
+14) See below for the SF Standard Drawings:
+a. Cover Page
+b. Floor Framing Layout
+c. Floor Bracing Layout
+d. Structural Steel Layout
+e. Ceiling Layout
+f. ICJ Layout (If applicable)
+g. Truss Layout
+h. Roof Framing Layout
+15) Cover Page
+a. Go to Project Document Browser >> Architectural documents >> Sheets >> Cover Page
+>> Right click >> Update and Open so the information you put on the Project Data at the
+start of the job will automatically be on the layout.
+i. Project: the builder’s name
+ii. Project ID: The Job Number
+iii. Project Address:
+• Number, Street
+• Suburb
+• State
+iv. Client: Insert the builder’s logo by dragging the image on the layout
+v. Insert the perspective image from the building.
+
+213 | P a g e
+
+Detailing Manual V3 – 20/05/2025
+
+b. Inserting the perspective
+i. Go to the 3D model >> View >> Isometric >> Tick Perspective.
+
+214 | P a g e
+
+Detailing Manual V3 – 20/05/2025
+
+c. Use the snipping tool >> take a screen shot of the model >> Save the image as
+“Perspective” inside the Job folder.
+
+d. Open the Cover Page again >> drag the image to the page >> place it in the center of the
+page >> adjust the size (the limits of the image must be on the black lines) >> the sides
+must be equally spaced.
+
+215 | P a g e
+
+Detailing Manual V3 – 20/05/2025
+
+e. Print the page: ctrl P >> Printer: PDF >> Sheet: A3 Landscape >> Scale: Fit to Page >> Plot
+Area: Window (select the dashed line) >> Layer Selection: Visible Layers >> Rotation:
+Auto >> OK >> Save it in the Job Folder//FRAME DETAILING// SF PLANS (ENGINEER
+MERGED)// Revision 1.
+
+16) Floor Framing Layout
+a. Right click on GROUND_FLOOR_FRAMING >> Update and open >> OK
+b. Do not change the Scale, it must be NTS.
+c. The template of each builder must have their logo in the client box. If there is a different
+logo, change it.
+d. Change manually:
+i. Project Name to the Builder’s Name
+ii. Detailer: your initials
+iii. Revision Number
+• For plans to be sent to the engineer, use P1 (P for Preliminary and 1 for
+the revision number).
+216 | P a g e
+
+Detailing Manual V3 – 20/05/2025
+
+•
+
+For plans to be sent to the builder and to the site, use C1 (C for
+Construction and 1 for the revision number).
+
+e. Right click in the page>> add drawing to sheet >> floor plan drawing >> ground walls >>
+Ok.
+
+f.
+
+Choose the best scale for the layout. Right click >> Set scaling factor >> Choose from the
+list of available scales or make a custom scale by selecting 1:?.
+
+217 | P a g e
+
+Detailing Manual V3 – 20/05/2025
+
+g. Select Visible Layers
+i. The panel labels must be on, and the k braces off.
+
+218 | P a g e
+
+Detailing Manual V3 – 20/05/2025
+
+f.
+
+Add all necessary notes on the layout.
+
+17) Floor Bracing Layout
+a. Follow the same steps of Item 3
+b. The only difference will be the layers that will show up.
+i. The k braces must be on and the labels off.
+
+18) Structural Steel Layout
+a. Follow the same steps of Item 4
+b. The only difference will be the layers that will show up.
+i. The structural steel must be on and the k braces and wall and ceiling labels off
+ii. Add dimensions to give structural steel location reference to the carpenters.
+iii. In the layout should only be visible posts and posts labels with reference dimensions.
+
+219 | P a g e
+
+Detailing Manual V3 – 20/05/2025
+
+220 | P a g e
+
+Detailing Manual V3 – 20/05/2025
+
+c. Add the structural steel schedule to the layout.
+i. Make a table using MS Excel and input all the structural steel needed for the job.
+
+ii. Select and copy the Excel table.
+iii. Go to the Drafting tab and select Table and tick From Clipboard.
+
+221 | P a g e
+
+Detailing Manual V3 – 20/05/2025
+
+iv. Adjust the text size >> Place the table in your desired location >> Edit the table by
+deleting some rows if necessary, and by adjusting the column size.
+
+222 | P a g e
+
+Detailing Manual V3 – 20/05/2025
+
+19) Ceiling Layout
+a. Follow the same steps in item 3 but in step c, instead of choosing ground walls, choose
+ground ceiling.
+b. Before inserting the drawing in the layout, right click and select load reference drawings.
+
+c. Select visible layers. Only the ceiling flat panel should have visible fill color and label.
+
+223 | P a g e
+
+Detailing Manual V3 – 20/05/2025
+
+20) ICJ`s Layout
+a. To prepare the ICJ Layout sheet, use the GROUND_FLOOR_ICJ_LAYOUT template, and
+follow the same steps in adding the reference drawings and selected layers.
+b. Select only the relevant layers and objects to be displayed for the ground wall
+
+reference drawing. Remove all internal walls from the display so only ICJ`s, labels
+and external walls is shown.
+
+c. Insert reference drawing of the roof layout.
+i. Reference Drawings >> Quick Load Drawing – Model Pair >> Roof layout
+ii. Select only the truss and truss label layers.
+iii. Only external walls as reference image and ICJ`s with labels should be visible.
+
+224 | P a g e
+
+Detailing Manual V3 – 20/05/2025
+
+21) Roof Truss Layout
+a. Follow the same steps in item 3 but in step c, instead of choosing ground walls, choose
+roof.
+b. Insert the drawing and load the reference drawings.
+c. Draw Speed brace lines in between trusses that are not supporting roof panels and
+make them with angles between 40 and 50 degrees.
+
+d. Select objects to be displayed with right click in the screen > Advanced > Display
+geomtry by type.
+
+225 | P a g e
+
+Detailing Manual V3 – 20/05/2025
+
+e. Select visible layers.
+
+f.
+
+Only walls that are support for trusses, roof accesses, strap braces, trusses and roof
+lines should be visible.
+
+22) Roof Framing Layout
+a. Follow the same steps in item 7 but instead of adding Speed braces to the layout, we
+need to add the Roof Hip Overhang.
+b. Measure the hip overhang at every corner of the building: Go to 3D >> Dimensions >>
+Direction: Two Points >> Projection Plane: Free >> Scale: 1:50 >> Measure from the
+corner of the wall panel up to the end of the roof panel.
+
+226 | P a g e
+
+Detailing Manual V3 – 20/05/2025
+
+c. Go back to the Roof Framing Layout >> Drafting Tab >> Reference Text 1 >> Type the hip
+overhang >> Insert at every corner of the drawing.
+
+227 | P a g e
+
+Detailing Manual V3 – 20/05/2025
+
+d. Edit Ceiling Battens Spacing according to the builder’s specifications and delete any
+unnecessary notes.
+
+e. Select visible layers.
+
+228 | P a g e
+
+Detailing Manual V3 – 20/05/2025
+
+23) Print the Panel Drawings
+a. Go to Structural drawings >> right click >> List View >> Click on Source to put the list in
+the alphabetic order >> Select all the panels >> Print >> PDF A4 Landscape >> OK >>
+Save as Panels in the Revision 1 folder in ENGINEER MERGED.
+
+b. Search in the computer “PDFSam basic” and merge the PDF files with the below format:
+i. Steelcraft Framing Installation Guide (Z:\Resource Library\Steelcraft
+Manuals\Framing Installation Guide)
+ii. SF Plans
+229 | P a g e
+
+Detailing Manual V3 – 20/05/2025
+
+iii. Panel Drawings
+c. Drag the files to PDFSam >> Place the files in the above format >> Run
+d. Change the File Name to the below format:
+SF-Job Number-Full Address-File Description-Revision Number (when applicable)
+
+In this case, the file description must be Engineering Plans with the corresponding
+revision number on the SF Plans
+24) Save a VXP file to send to the engineer.
+a. Go to the 3D structural model >> File >> Save as >> Save the job SF-Job Number-Full
+Address-3D Model-Revision Number >> 3D Models (*.vxm) format.
+
+b. Upload it to SF Google Drive
+230 | P a g e
+
+Detailing Manual V3 – 20/05/2025
+
+i.
+ii.
+iii.
+iv.
+v.
+
+password: Focus (01).
+Go to Jobs 2022 folder.
+Go to the builder’s folder.
+Create the job folder.
+Drag all relevant files to the job folder.
+• Architectural plans
+• SF Plans
+• Vertex 3D Model
+vi. Right click on the folder >> Share >> Change to anyone with the link >> Copy Link
+25) Send an email with the Google Drive link to the structural engineer asking for Form 15
+
+Step 31
+Fixing all the mark-ups and resending for the engineer approval.
+1) Once the structural engineer replies, he may give you second mark-ups before he gives you
+Form 15.
+2) Do all the mark-ups requested by the structural engineer.
+3) Add notes to plans for connections, additional straps, walls that require battening out and
+anything non-standard.
+4) Include screenshots of any unusual detail to make it clearer to the carpenters.
+5) Send the revised plans to the structural engineer.
+6) Receive Form 15 and save it in the Customer Merged Folder with the SF standard file name.
+SF-Job No.-Full Address-Form 15
+
+231 | P a g e
+
+Detailing Manual V3 – 20/05/2025
+
+Step 32
+Generating the CSV Files
+1) CSV files for wall frames, roof panels, and ceiling panels
+a. Go to Output tab>> NC Output >> Howick.
+
+b. Select all wall panels, roof panels, and ceiling panels >> press Select
+
+OBS: If there is any frame with a star in the status column, it means that the panel drawing for that
+frame is not updated. The detailer then needs to update their panel drawings.
+
+232 | P a g e
+
+Detailing Manual V3 – 20/05/2025
+
+c. After all panels are updated and selected, press Write Output.
+
+d. Open the Error Message with Notepad
+
+233 | P a g e
+
+Detailing Manual V3 – 20/05/2025
+
+i. Panel out of date means that the panel drawings are not updated – to fix it,
+update the panel drawings.
+ii. Bad dimple – see on Step 30, item 7.
+iii. Web notch has exceeded maximum limit means that a web notch is too big, and
+it will cause a problem when the piece is rolling in the machine. To fix this
+problem, change the connection to a swaged connection, you may need to
+mirror the stud in some cases.
+
+iv. Collision between 2 pieces are normally pieces that are touching each other but
+not connected, check they must be connected or merged. If they are pieces that
+should not be connected, the detailer needs to analyze if the collision is a
+problem to assemble or not.
+
+v. Missing connection is a similar error to collision.
+e. After checking all the error messages, update the drawings again and regenerate the
+CSV files.
+
+2) CSV files for Roof Trusses
+a. Do the same steps to trusses but use Howick-Trusses.
+
+234 | P a g e
+
+Detailing Manual V3 – 20/05/2025
+
+b. Save the CSV Files in the CSV FILES folder in the job folder.
+i. Go to the Vertex folder of the job (Z:\Vertex\shared\projects) >> Look for the
+job number >> Go to the Howick folder.
+ii. Separate the CSV files into 2 folders: Walls and trusses.
+
+iii. Separate the walls folder into wall panels, ceiling panels, and roof panels; and
+separate the trusses folder according to its truss packs.
+
+iv. Then sort the files in each folder according to their profile.
+
+v. In separating the trusses into packs, first consider the size of the trusses and
+then the quantity of each pack. It’s best to join trusses with similar lengths in
+one pack while keeping the quantity of each pack with a maximum of 15 trusses.
+It is also best to evenly distribute the trusses for each pack whenever possible.
+
+235 | P a g e
+
+Detailing Manual V3 – 20/05/2025
+
+Step 33
+Finalizing the job
+1) Send the SF Plans, Form 15, Framing Installation Guide, and the Framing Model to
+sales@steelcraftframing.com.au and cc accountant@steelcraftframing.com.au
+NOTE:
+The SF Plans, Form 15, and Framing installation guide must be merged into one file in the below
+order:
+•
+•
+•
+
+Form 15
+Framing Installation Guide
+SF Plans
+
+236 | P a g e
+
+Detailing Manual V3 – 20/05/2025
+
+2) Do the Factory Checklist for the Wall Frames
+a. Use the snipping tool to place the CSV files on the factory checklist.
+
+3) Do the Factory Checklist for Structural Steel.
+
+237 | P a g e
+
+Detailing Manual V3 – 20/05/2025
+
+4) Do the Factory Checklist for the Trusses
+
+5)
+6)
+7)
+8)
+
+Print 2 copies of each Factory Checklist in A4
+Print the structural steel drawings in A3, while print the wall panel and truss drawings in A4.
+Print the Roof Trusses layout in A4 with the truss packs highlighted.
+Print an A4 paper with the Job Name in the center of the paper in capital letters and letter size
+80.
+
+238 | P a g e
+
+Detailing Manual V3 – 20/05/2025
+
+9) Complete the SF Bag with the Architectural Plans, SF Plans (Customer Merged), Framing
+Installation Guide, Carpenter’s Checklist, and one black permanent marker – Write the job address
+on the bag.
+10) Save the all the CSV Files (including panels and trusses) in one USB – write the job number on the
+label.
+a. Erase old file before saving the CSV for your job.
+b. Write the job number in the folder inside the USB, then the factory can cross check if the
+files match with the label of the USB.
+c. If after you send the CSV to production, you need to change a panel or truss, or add one
+more file, pick the USB from production and add or replace the new file.
+NOTE:
+DO NOT PICK A NEW USB TO PUT THE NEW FILES, OTHERWISE THERE WILL BE 2, 3, 4, EVEN 5 USB’s FOR
+THE SAME JOB IN THE FACTORY. THIS CAUSES PRODUCTION ERRORS
+11) Put all panel drawings, all factory checklists, dispatch checklist, on the left-hand side of an
+empty shelve in the Stock Room
+12) Put the label in front of the shelf to identify that job.
+
+239 | P a g e
+
+Detailing Manual V3 – 20/05/2025
+
+13) Complete the detailing checklist.
+240 | P a g e
+
+Detailing Manual V3 – 20/05/2025
+
+14) Upload Factory Checklists, Detailing Checklist, Dispatch Form 15, and SF Plans to Builder trend.
+15) Generate reports.
+a. Right-click on Reports >> Excel Lists >> Profiles by Panels >> Select all >> ok.
+
+b. Save it in the job folder and send it to accounts@steelcraftframing.com.au and cc
+admin@steelcraftframing.com.au.
+Appendix A
+
+Layers Index
+Description
+Rectangle lines on the GF Layout
+Dimensions on GF
+Dimensions, dashed lines, and text
+for trusses on Roof Layout
+Dimensions on FF wall layout
+Dimensions, dashed lines, and text
+on FF deck layout
+Dimensions for Structural Steel
+Flooring sheets
+Dimensions, dashed lines, and text
+for roof panels on Roof Layout
+Wall panel labels
+K braces labels
+
+Layer
+number
+245
+246
+
+Layer
+Name
+Red Pen 1
+Red Pen 2
+
+247
+
+Red Pen 3
+
+248
+
+Red Pen 4
+
+249
+
+Red Pen 5
+
+250
+251
+
+Red Pen 6
+Red Pen 7
+
+252
+
+Red Pen 8
+
+47
+49
+
+Outlines
+Assembly
+Piece
+Labels
+Piece
+Labels
+
+Structural steel labels
+
+43
+
+Roof panel labels
+
+43
+
+241 | P a g e
+
+Detailing Manual V3 – 20/05/2025
+
+Appendix B
+SF Standard Drawings
+1. SF Plans
+Page
+1
+2
+3
+4
+5
+6
+7
+8
+
+Drawing
+Cover Page
+Framing Layout
+Bracing Layout
+Structural Steel Layout
+Ceiling Layout (If applicable)
+ICJ Layout (If applicable)
+Roof Truss Layout
+Roof Framing Layout
+
+Page
+1
+2
+3
+4
+5
+6
+7
+8
+9
+10
+
+Drawing
+Framing Installation Guide
+Cover Page
+Framing Layout
+Bracing Layout
+Structural Steel Layout
+Ceiling Layout (If applicable)
+ICJ Layout (If applicable)
+Roof Truss Layout
+Roof Framing Layout
+Panels
+
+2. SF Plans (Engineering)
+
+3. SF Plans (Customer)
+Page
+1
+2
+3
+4
+5
+6
+7
+8
+9
+10
+
+Drawing
+Form 15
+Framing Installation Guide
+Cover Page
+Framing Layout
+Bracing Layout
+Structural Steel Layout
+Ceiling Layout (If applicable)
+ICJ Layout (If applicable)
+Roof Truss Layout
+Roof Framing Layout
+
+242 | P a g e
+
+Detailing Manual V3 – 20/05/2025
+
+Appendix C
+SF Standard Panel Labels
+Label
+E-1
+I-1
+B-1
+T1
+F-1
+R1
+RG-1
+C1
+BH-1
+BF-1
+Be1
+P1
+
+Description
+External Walls
+Internal Walls
+Webbed Beams
+Trusses
+Filler Panels (Floor System)
+Roof Panels
+Roof Fillers
+Ceiling Panels
+Bulkheads
+Bath Frames
+Structural Beams
+Structural Posts and Columns
+
+Appendix D
+SF Standard File Naming
+Keep file names standard using the below format:
+SF-Project Number- Full Address-File Description
+➢
+➢
+➢
+➢
+➢
+➢
+
+Form 15
+3D Model-REV#
+Framing Model
+Plans
+Engineering Plans-REV#
+Builder Plans
+
+EXAMPLE:
+
+243 | P a g e
+
+Detailing Manual V3 – 20/05/2025
+
+Appendix E
+Changing Vertex Settings
+1) A good practice is when changing something on the custom folder, send an email to the rest of
+the team in the end of the day explaining what has changed.
+
+244 | P a g e
+
+

@@ -1,0 +1,403 @@
+{
+    "version": "1.0",
+    "source": "Vertex_Master_Guide.txt",
+    "description": "Processed Vertex BD detailing rules",
+    "steps": {
+        "1": {
+            "title": "Introduction & Workflow Overview",
+            "description": "Overview of the Steelcraft framing detailing workflow",
+            "phase": "setup"
+        },
+        "2": {
+            "title": "Receiving the Job / Getting Started",
+            "description": "Initial job preparation and file organization",
+            "phase": "setup",
+            "actions": [
+                "Create job folder structure",
+                "Collect architectural drawings",
+                "Review scope of work"
+            ]
+        },
+        "3": {
+            "title": "Creating a New Job",
+            "description": "Set up project in Vertex BD",
+            "phase": "setup",
+            "vertex_path": "File >> New",
+            "actions": [
+                "Insert job number in Project ID",
+                "Insert job address in Name",
+                "Select appropriate template"
+            ]
+        },
+        "4": {
+            "title": "Set Project Parameters",
+            "description": "Configure floor heights and joinery settings",
+            "phase": "setup",
+            "vertex_path": "Settings >> Design Settings >> Project Parameters",
+            "parameters": {
+                "ground_floor_height": "2700mm typical",
+                "joinery_height": "2100mm or 2400mm"
+            },
+            "actions": [
+                "Set ground floor height",
+                "Set joinery height",
+                "Configure wind category"
+            ]
+        },
+        "5": {
+            "title": "Import DWG into Vertex",
+            "description": "Load architectural CAD as reference",
+            "phase": "setup",
+            "vertex_path": "File >> Open file",
+            "actions": [
+                "Open DWG file",
+                "Save as .vxp in ref folder",
+                "Open Reference Drawing or Model",
+                "Move to reference point (Shift+A)",
+                "Select relevant layers"
+            ],
+            "common_mistakes": [
+                "Forgetting to move DWG to reference point",
+                "Not saving as .vxp before setting as reference"
+            ]
+        },
+        "6": {
+            "title": "Generating Walls for Ground Floor",
+            "description": "Create external and internal wall frames",
+            "phase": "walls",
+            "vertex_path": "Wall >> External/Internal Wall type",
+            "actions": [
+                "Draw external walls clockwise",
+                "Arrow points to external side",
+                "Draw internal load-bearing walls",
+                "Draw internal non-load-bearing walls",
+                "Check connections (red=connected, blue=not)",
+                "Create T or corner connections"
+            ],
+            "rules": {
+                "external_wall_bmt": "0.75 minimum",
+                "internal_lb_bmt": "0.75 minimum",
+                "internal_nlb_bmt": "0.55 minimum",
+                "nlb_ceiling_gap_battens": "30mm",
+                "nlb_ceiling_gap_icj": "15mm"
+            },
+            "keyboard_shortcuts": {
+                "I": "Lock vertical direction",
+                "U": "Lock horizontal direction"
+            },
+            "common_mistakes": [
+                "90mm wall gap: SF 89mm creates 1mm gap",
+                "Arrow pointing wrong direction",
+                "Missing wall connections"
+            ]
+        },
+        "7": {
+            "title": "Creating Bulkheads and Bath Frames",
+            "description": "Special height walls for architectural features",
+            "phase": "walls",
+            "vertex_path": "Wall >> Bulkhead/Bath Frame type",
+            "rules": {
+                "bath_frame_height": "500-600mm typical"
+            }
+        },
+        "8": {
+            "title": "First Floor Slab",
+            "description": "Create floor platform for upper levels",
+            "phase": "walls",
+            "vertex_path": "Floor Tool"
+        },
+        "9": {
+            "title": "Inserting Windows",
+            "description": "Add window openings with correct clearances",
+            "phase": "openings",
+            "vertex_path": "Insert Window >> Exterior Opening >> Custom",
+            "rules": {
+                "header_clearance": "+30mm above joinery",
+                "sill_clearance": "+30mm below window",
+                "standard_headers": [
+                    "2130mm",
+                    "2430mm"
+                ],
+                "kitchen_bench_sill": "870mm (900mm bench - 30mm)"
+            }
+        },
+        "10": {
+            "title": "Inserting Doors",
+            "description": "Add door openings with standard clearances",
+            "phase": "openings",
+            "vertex_path": "Insert Door >> 01.sfp basic Openings",
+            "rules": {
+                "width_clearance": "+53mm",
+                "height_clearance": "+60mm",
+                "min_corner_distance": "35mm",
+                "cavity_slider_wall": "90mm only"
+            },
+            "standard_openings": {
+                "620x2040": {
+                    "frame": "673x2100"
+                },
+                "720x2040": {
+                    "frame": "773x2100"
+                },
+                "820x2040": {
+                    "frame": "873x2100"
+                },
+                "920x2040": {
+                    "frame": "973x2100"
+                }
+            },
+            "cavity_slider_widths": {
+                "620": "1300",
+                "720": "1500",
+                "820": "1700",
+                "920": "1900"
+            },
+            "double_cavity_slider": {
+                "formula": "leaf_width x 4 + 80mm"
+            }
+        },
+        "11": {
+            "title": "Insert Ceiling",
+            "description": "Define ceiling envelope for roof generation",
+            "phase": "roof",
+            "vertex_path": "F4 >> Ground Floor Ceiling >> Ceiling",
+            "notes": [
+                "Include porch, alfresco, balconies"
+            ]
+        },
+        "12": {
+            "title": "Generating Roof",
+            "description": "Create roof from eave lines",
+            "phase": "roof",
+            "vertex_path": "Roof >> Roof Generator",
+            "parameters": {
+                "material": "ROOF_C89x41_0.75",
+                "fascia_height": "200mm typical"
+            },
+            "notes": [
+                "Pick largest eave overhang first",
+                "Hips and valleys pass through wall corners"
+            ]
+        },
+        "13": {
+            "title": "Generating Roof Trusses",
+            "description": "Insert trusses with correct spacing",
+            "phase": "roof",
+            "vertex_path": "Roof Layout >> Truss >> Trusses",
+            "rules": {
+                "metal_roof_spacing": "1200mm",
+                "tile_roof_spacing": "600mm",
+                "truss_thickness": "45mm",
+                "max_truss_length": "12000mm",
+                "hip_drop": "90mm",
+                "first_truss_distance": "1200-1800mm from external wall",
+                "truss_offset_on_split": "45mm"
+            },
+            "common_mistakes": [
+                "Truss over 12m not split on LB wall",
+                "Truss blocking manhole or AC return",
+                "First truncated truss too close to wall"
+            ]
+        },
+        "14": {
+            "title": "Inserting Structural Steel",
+            "description": "Add beams, posts, and connections",
+            "phase": "structural",
+            "vertex_path": "Modeling >> Component >> SCF >> Standard Structural Steel",
+            "elements": [
+                "180 PFC",
+                "Telescopic posts",
+                "Adjustable posts"
+            ],
+            "notes": [
+                "Telescopic posts: covered by brickwork",
+                "Adjustable posts: send 500mm longer than modeled"
+            ]
+        },
+        "15": {
+            "title": "Checking Elevations",
+            "description": "Verify heights and clearances",
+            "phase": "structural"
+        },
+        "16": {
+            "title": "Generating Roof Panels",
+            "description": "Create manufactureable roof panels",
+            "phase": "panels",
+            "vertex_path": "Roof Layout >> Panel Break >> Generate Panels",
+            "rules": {
+                "max_panel_width": "2400mm",
+                "max_panel_length": "6000mm",
+                "rafter_spacing_metal": "1200mm",
+                "rafter_spacing_tile": "600mm"
+            }
+        },
+        "17": {
+            "title": "Hip Corners",
+            "description": "Handle hip corner panel details",
+            "phase": "panels"
+        },
+        "18": {
+            "title": "Adjusting Panels",
+            "description": "Fine-tune panel layouts",
+            "phase": "panels"
+        },
+        "19": {
+            "title": "Eave Overhangs",
+            "description": "Configure eave details",
+            "phase": "panels"
+        },
+        "20": {
+            "title": "Generating Wall Panels",
+            "description": "Create wall frame panels",
+            "phase": "panels",
+            "vertex_path": "Select walls >> Right click >> Generate Parts"
+        },
+        "21": {
+            "title": "Panel Cleanup",
+            "description": "Review and adjust panel layouts",
+            "phase": "panels"
+        },
+        "22": {
+            "title": "Bracing",
+            "description": "Add wall bracing per engineer specs",
+            "phase": "panels"
+        },
+        "23": {
+            "title": "Noggings",
+            "description": "Add horizontal noggins",
+            "phase": "panels"
+        },
+        "24": {
+            "title": "Service Holes",
+            "description": "Add penetrations for services",
+            "phase": "panels"
+        },
+        "25": {
+            "title": "Hold Downs",
+            "description": "Add structural hold downs",
+            "phase": "panels"
+        },
+        "26": {
+            "title": "Labels and Marks",
+            "description": "Add identification labels",
+            "phase": "panels"
+        },
+        "27": {
+            "title": "Collision Check",
+            "description": "Verify no element clashes",
+            "phase": "finalize",
+            "vertex_path": "3D View >> Visual inspection"
+        },
+        "28": {
+            "title": "Panel Drawings",
+            "description": "Generate fabrication drawings",
+            "phase": "finalize",
+            "vertex_path": "Select panels >> Open Drawing >> Create Panel Drawing"
+        },
+        "29": {
+            "title": "Layout Drawings",
+            "description": "Generate layout drawings",
+            "phase": "finalize"
+        },
+        "30": {
+            "title": "Truss Drawings",
+            "description": "Generate truss fabrication drawings",
+            "phase": "finalize"
+        },
+        "31": {
+            "title": "PDF Generation",
+            "description": "Export drawings as PDF",
+            "phase": "finalize"
+        },
+        "32": {
+            "title": "CSV Export",
+            "description": "Export data for manufacturing",
+            "phase": "finalize",
+            "vertex_path": "File >> Export >> CSV"
+        },
+        "33": {
+            "title": "Final Review",
+            "description": "Complete project review and handoff",
+            "phase": "finalize"
+        }
+    },
+    "wall_specifications": {
+        "wall_types": {
+            "external": {
+                "min_bmt": 0.75,
+                "profiles": [
+                    "SF 70x35mm",
+                    "SF 90x35mm",
+                    "SF 140x35mm"
+                ]
+            },
+            "internal_load_bearing": {
+                "min_bmt": 0.75,
+                "profiles": [
+                    "SF 70x35mm",
+                    "SF 90x35mm"
+                ]
+            },
+            "internal_non_load_bearing": {
+                "min_bmt": 0.55,
+                "profiles": [
+                    "SF 70x35mm",
+                    "SF 90x35mm"
+                ],
+                "height_adjustment": {
+                    "ceiling_battens": -30,
+                    "icj": -15
+                }
+            },
+            "bulkhead": {
+                "min_bmt": 0.55,
+                "bottom_height_variable": true
+            },
+            "bath_frame": {
+                "min_bmt": 0.55,
+                "typical_height": 550
+            }
+        },
+        "standard_heights": {
+            "min_wall_height": 2440,
+            "typical_ground_floor": 2700,
+            "typical_joinery_2100": 2100,
+            "typical_joinery_2400": 2400
+        }
+    },
+    "truss_specifications": {
+        "spacing": {
+            "metal_roof": 1200,
+            "tile_roof": 600
+        },
+        "thickness": 45,
+        "max_length": 12000,
+        "hip_drop": 90,
+        "split_offset": 45,
+        "first_truss_range": [
+            1200,
+            1800
+        ]
+    },
+    "panel_specifications": {
+        "roof_panels": {
+            "max_width": 2400,
+            "max_length": 6000
+        },
+        "rafter_spacing": {
+            "metal_roof": 1200,
+            "tile_roof": 600
+        }
+    },
+    "span_limits": {
+        "max_span_without_lb": 6200,
+        "max_truss_span": 12000
+    },
+    "clearances": {
+        "door_width": 53,
+        "door_height": 60,
+        "window_header": 30,
+        "window_sill": 30,
+        "min_door_from_corner": 35
+    }
+}
